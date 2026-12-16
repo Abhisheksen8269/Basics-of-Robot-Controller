@@ -1,5 +1,7 @@
 # ROS 2 Core — 1-Week Teaching Plan & Hands-On Guide (Sessions 8–14)
 
+For first-time setup on Ubuntu 22.04 with ROS 2 Humble and Gazebo Harmonic, see [INSTALLATION.md](INSTALLATION.md).
+
 All code examples live inside `src/` in four beginner-friendly packages:
 1. `course_interfaces` — Custom `.msg`, `.srv`, `.action`
 2. `course_ros2_basics` — Nodes, Topics, Services, Actions, Params/YAML, Launch, QoS *(1st-semester beginner C++ bridge from `src/cpp_basics_to_oop` — see `src/course_ros2_basics/README.md`)*

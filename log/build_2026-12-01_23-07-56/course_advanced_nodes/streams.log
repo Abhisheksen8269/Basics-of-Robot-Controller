@@ -1,0 +1,40 @@
+[0.045s] Invoking command in '/home/abhishek/new_course/build/course_advanced_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_advanced_nodes -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_advanced_nodes
+[0.654s] -- The C compiler identification is GNU 9.5.0
+[1.136s] -- The CXX compiler identification is GNU 9.5.0
+[1.225s] -- Detecting C compiler ABI info
+[1.532s] -- Detecting C compiler ABI info - failed
+[1.533s] -- Check for working C compiler: /usr/lib/ccache/cc
+[1.855s] -- Check for working C compiler: /usr/lib/ccache/cc - broken
+[1.861s] CMake Error at /usr/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake:69 (message):
+[1.863s]   The C compiler
+[1.863s] 
+[1.863s]     "/usr/lib/ccache/cc"
+[1.864s] 
+[1.864s]   is not able to compile a simple test program.
+[1.864s] 
+[1.864s]   It fails with the following output:
+[1.864s] 
+[1.865s]     Change Dir: /home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeTmp
+[1.865s]     
+[1.865s]     Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_2ab64/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_2ab64.dir/build.make CMakeFiles/cmTC_2ab64.dir/build
+[1.865s]     gmake[1]: Entering directory '/home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeTmp'
+[1.865s]     Building C object CMakeFiles/cmTC_2ab64.dir/testCCompiler.c.o
+[1.865s]     /usr/lib/ccache/cc    -o CMakeFiles/cmTC_2ab64.dir/testCCompiler.c.o -c /home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeTmp/testCCompiler.c
+[1.866s]     ccache: error: Failed to create temporary file for /home/abhishek/.ccache/tmp/tmp.cpp_stdout.5q0F6a: Read-only file system
+[1.866s]     gmake[1]: *** [CMakeFiles/cmTC_2ab64.dir/build.make:78: CMakeFiles/cmTC_2ab64.dir/testCCompiler.c.o] Error 1
+[1.866s]     gmake[1]: Leaving directory '/home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeTmp'
+[1.866s]     gmake: *** [Makefile:127: cmTC_2ab64/fast] Error 2
+[1.866s]     
+[1.866s]     
+[1.867s] 
+[1.867s]   
+[1.867s] 
+[1.867s]   CMake will not be able to correctly generate this project.
+[1.867s] Call Stack (most recent call first):
+[1.868s]   CMakeLists.txt:2 (project)
+[1.868s] 
+[1.869s] 
+[1.890s] -- Configuring incomplete, errors occurred!
+[1.891s] See also "/home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeOutput.log".
+[1.891s] See also "/home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeError.log".
+[1.892s] Invoked command in '/home/abhishek/new_course/build/course_advanced_nodes' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_advanced_nodes -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_advanced_nodes

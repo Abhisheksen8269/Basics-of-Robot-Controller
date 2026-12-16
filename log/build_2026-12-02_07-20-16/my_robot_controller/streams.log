@@ -1,0 +1,53 @@
+[0.049s] Invoking command in '/home/abhishek/new_course/build/my_robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/my_robot_controller -- -j16 -l16
+[0.121s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.529s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.593s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.598s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.611s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.630s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.654s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.720s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.723s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.990s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.108s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.388s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.389s] -- Configured cppcheck include dirs: 
+[1.389s] -- Configured cppcheck exclude dirs and/or files: 
+[1.390s] -- Added test 'lint_cmake' to check CMake code style
+[1.393s] -- Added test 'uncrustify' to check C / C++ code style
+[1.393s] -- Configured uncrustify additional arguments: 
+[1.394s] -- Added test 'xmllint' to check XML markup files
+[1.397s] -- Configuring done
+[1.441s] -- Generating done
+[1.454s] -- Build files have been written to: /home/abhishek/new_course/build/my_robot_controller
+[1.510s] [35m[1mConsolidate compiler generated dependencies of target test_node[0m
+[1.512s] [35m[1mConsolidate compiler generated dependencies of target talker[0m
+[1.512s] [35m[1mConsolidate compiler generated dependencies of target listener[0m
+[1.545s] [ 33%] Built target test_node
+[1.551s] [ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/publisher.cpp.o[0m
+[1.551s] [ 83%] Built target listener
+[7.808s] [100%] [32m[1mLinking CXX executable talker[0m
+[8.098s] [100%] Built target talker
+[8.118s] Invoked command in '/home/abhishek/new_course/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/my_robot_controller -- -j16 -l16
+[8.122s] Invoking command in '/home/abhishek/new_course/build/my_robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/my_robot_controller
+[8.137s] -- Install configuration: ""
+[8.137s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/test_node
+[8.137s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/talker
+[8.140s] -- Set runtime path of "/home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/talker" to ""
+[8.140s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/listener
+[8.141s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/package_run_dependencies/my_robot_controller
+[8.141s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/parent_prefix_path/my_robot_controller
+[8.141s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.sh
+[8.141s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.dsv
+[8.142s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/path.sh
+[8.142s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/path.dsv
+[8.142s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.bash
+[8.142s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.sh
+[8.142s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.zsh
+[8.142s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.dsv
+[8.143s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/package.dsv
+[8.143s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/packages/my_robot_controller
+[8.143s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig.cmake
+[8.143s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig-version.cmake
+[8.143s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/package.xml
+[8.146s] Invoked command in '/home/abhishek/new_course/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/my_robot_controller

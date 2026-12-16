@@ -1,0 +1,40 @@
+[0.048s] Invoking command in '/home/abhishek/new_course/build/course_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_interfaces -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_interfaces
+[0.672s] -- The C compiler identification is GNU 9.5.0
+[1.153s] -- The CXX compiler identification is GNU 9.5.0
+[1.246s] -- Detecting C compiler ABI info
+[1.560s] -- Detecting C compiler ABI info - failed
+[1.561s] -- Check for working C compiler: /usr/lib/ccache/cc
+[1.888s] -- Check for working C compiler: /usr/lib/ccache/cc - broken
+[1.888s] CMake Error at /usr/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake:69 (message):
+[1.888s]   The C compiler
+[1.889s] 
+[1.889s]     "/usr/lib/ccache/cc"
+[1.889s] 
+[1.890s]   is not able to compile a simple test program.
+[1.890s] 
+[1.892s]   It fails with the following output:
+[1.895s] 
+[1.897s]     Change Dir: /home/abhishek/new_course/build/course_interfaces/CMakeFiles/CMakeTmp
+[1.898s]     
+[1.899s]     Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c0bc6/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c0bc6.dir/build.make CMakeFiles/cmTC_c0bc6.dir/build
+[1.901s]     gmake[1]: Entering directory '/home/abhishek/new_course/build/course_interfaces/CMakeFiles/CMakeTmp'
+[1.903s]     Building C object CMakeFiles/cmTC_c0bc6.dir/testCCompiler.c.o
+[1.904s]     /usr/lib/ccache/cc    -o CMakeFiles/cmTC_c0bc6.dir/testCCompiler.c.o -c /home/abhishek/new_course/build/course_interfaces/CMakeFiles/CMakeTmp/testCCompiler.c
+[1.904s]     ccache: error: Failed to create temporary file for /home/abhishek/.ccache/tmp/tmp.cpp_stdout.N2HQgZ: Read-only file system
+[1.904s]     gmake[1]: *** [CMakeFiles/cmTC_c0bc6.dir/build.make:78: CMakeFiles/cmTC_c0bc6.dir/testCCompiler.c.o] Error 1
+[1.905s]     gmake[1]: Leaving directory '/home/abhishek/new_course/build/course_interfaces/CMakeFiles/CMakeTmp'
+[1.905s]     gmake: *** [Makefile:127: cmTC_c0bc6/fast] Error 2
+[1.905s]     
+[1.905s]     
+[1.906s] 
+[1.906s]   
+[1.906s] 
+[1.906s]   CMake will not be able to correctly generate this project.
+[1.907s] Call Stack (most recent call first):
+[1.907s]   CMakeLists.txt:2 (project)
+[1.907s] 
+[1.908s] 
+[1.909s] -- Configuring incomplete, errors occurred!
+[1.910s] See also "/home/abhishek/new_course/build/course_interfaces/CMakeFiles/CMakeOutput.log".
+[1.910s] See also "/home/abhishek/new_course/build/course_interfaces/CMakeFiles/CMakeError.log".
+[1.912s] Invoked command in '/home/abhishek/new_course/build/course_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_interfaces -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_interfaces

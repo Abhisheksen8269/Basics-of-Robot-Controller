@@ -1,0 +1,9 @@
+-- The C compiler identification is GNU 9.5.0
+-- The CXX compiler identification is GNU 9.5.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /usr/lib/ccache/cc
+-- Check for working C compiler: /usr/lib/ccache/cc - broken
+-- Configuring incomplete, errors occurred!
+See also "/home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeOutput.log".
+See also "/home/abhishek/new_course/build/course_advanced_nodes/CMakeFiles/CMakeError.log".

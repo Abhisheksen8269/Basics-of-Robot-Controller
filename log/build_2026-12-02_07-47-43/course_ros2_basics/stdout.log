@@ -1,0 +1,12 @@
+[  8%] Built target 01_simple_node
+[ 16%] Built target 05_service_client
+[ 25%] Built target 04_service_server
+[ 33%] Built target 02_publisher_node
+[ 41%] Built target 06_action_server
+[ 50%] Built target 08_params_node
+[ 58%] Built target 09_custom_msg_pub
+[ 66%] Built target 07_action_client
+[ 75%] Built target 03_subscriber_node
+[ 83%] Built target 10_custom_msg_sub
+[ 91%] Built target 11_qos_talker
+[100%] Built target 12_qos_listener

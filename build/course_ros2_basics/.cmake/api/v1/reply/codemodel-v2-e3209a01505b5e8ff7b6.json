@@ -1,0 +1,178 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-dbcfe888ed93481207b2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "course_ros2_basics",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "01_simple_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-01_simple_node-23749aca09203534bb28.json",
+					"name" : "01_simple_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "02_publisher_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-02_publisher_node-f9457f745794e5fcff7b.json",
+					"name" : "02_publisher_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "03_subscriber_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-03_subscriber_node-68894c4d00a9a9a57b1a.json",
+					"name" : "03_subscriber_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "04_service_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-04_service_server-a34d66bdd957cfe915b3.json",
+					"name" : "04_service_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "05_service_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-05_service_client-b33924898869b8f6edb1.json",
+					"name" : "05_service_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "06_action_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-06_action_server-d1bb7ebaecf649bad90b.json",
+					"name" : "06_action_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "07_action_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-07_action_client-5475ef00ed9d466fc521.json",
+					"name" : "07_action_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "08_params_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-08_params_node-c1fbef16335eb8710d4d.json",
+					"name" : "08_params_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "09_custom_msg_pub::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-09_custom_msg_pub-d38c80627ab8700c02e2.json",
+					"name" : "09_custom_msg_pub",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "10_custom_msg_sub::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-10_custom_msg_sub-2bad44bc429f29eb3050.json",
+					"name" : "10_custom_msg_sub",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "11_qos_talker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-11_qos_talker-dcafb822403dff989346.json",
+					"name" : "11_qos_talker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "12_qos_listener::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-12_qos_listener-0bca40c90f056c77845c.json",
+					"name" : "12_qos_listener",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "course_ros2_basics_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-course_ros2_basics_uninstall-0a3f49761aab92274ccb.json",
+					"name" : "course_ros2_basics_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-d7edf47136cdd5579502.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/abhishek/new_course/build/course_ros2_basics",
+		"source" : "/home/abhishek/new_course/src/course_ros2_basics"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

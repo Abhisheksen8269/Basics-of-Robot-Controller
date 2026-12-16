@@ -1,0 +1,4 @@
+source;share/course_advanced_nodes/local_setup.bash
+source;share/course_advanced_nodes/local_setup.dsv
+source;share/course_advanced_nodes/local_setup.sh
+source;share/course_advanced_nodes/local_setup.zsh

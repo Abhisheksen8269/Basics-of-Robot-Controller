@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="modular_bot">
+
+  <!-- 1. Properties (Variables) -->
+  <xacro:property name="body_len" value="0.4"/>
+  <xacro:property name="body_width" value="0.3"/>
+  <xacro:property name="body_height" value="0.1"/>
+  <xacro:property name="wheel_radius" value="0.08"/>
+  <xacro:property name="wheel_width" value="0.04"/>
+
+  <!-- 2. Include our modular wheel macro file -->
+  <xacro:include filename="$(find course_tf2_and_urdf)/urdf/wheel_macro.xacro"/>
+
+  <!-- 3. Chassis link -->
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="${body_len} ${body_width} ${body_height}"/>
+      </geometry>
+      <material name="green">
+        <color rgba="0.1 0.7 0.3 1.0"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- 4. Call the wheel macro twice (Left & Right) -->
+  <xacro:robot_wheel prefix="left"
+                     y_offset="${(body_width + wheel_width)/2}"
+                     radius="${wheel_radius}"
+                     width="${wheel_width}"/>
+
+  <xacro:robot_wheel prefix="right"
+                     y_offset="${-(body_width + wheel_width)/2}"
+                     radius="${wheel_radius}"
+                     width="${wheel_width}"/>
+
+</robot>
+

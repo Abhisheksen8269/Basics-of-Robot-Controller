@@ -1,0 +1,5 @@
+/**:
+  ros__parameters:
+    robot_name: "rover_alpha"
+    max_speed: 5.0
+

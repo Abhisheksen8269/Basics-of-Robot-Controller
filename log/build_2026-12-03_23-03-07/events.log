@@ -1,0 +1,566 @@
+[0.000000] (-) TimerEvent: {}
+[0.000691] (-) JobUnselected: {'identifier': 'course_advanced_nodes'}
+[0.000812] (-) JobUnselected: {'identifier': 'course_interfaces'}
+[0.001089] (-) JobUnselected: {'identifier': 'course_tf2_and_urdf'}
+[0.001217] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.001284] (course_ros2_basics) JobQueued: {'identifier': 'course_ros2_basics', 'dependencies': OrderedDict([('course_interfaces', '/home/abhishek/new_course/install/course_interfaces')])}
+[0.001365] (course_ros2_basics) JobStarted: {'identifier': 'course_ros2_basics'}
+[0.029503] (course_ros2_basics) JobProgress: {'identifier': 'course_ros2_basics', 'progress': 'cmake'}
+[0.031244] (course_ros2_basics) JobProgress: {'identifier': 'course_ros2_basics', 'progress': 'build'}
+[0.033199] (course_ros2_basics) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abhishek/new_course/build/course_ros2_basics', '--', '-j16', '-l16'], 'cwd': '/home/abhishek/new_course/build/course_ros2_basics', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/abhishek/Downloads/Antigravity IDE'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'abhishek'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd", "stepIndex":143, "toolCall":{"id":"call_3425864877951023543", "name":"run_command", "argumentsJson":"{\\"BypassSandbox\\":true,\\"CommandLine\\":\\"colcon build --packages-select course_ros2_basics\\",\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Rebuild course_ros2_basics package\\"}"}}, "conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd", "stepIndex":143, "rootConversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd", "contentKind":"CONTENT_KIND_CONVERSATION"}'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/home/abhishek/Downloads/Antigravity IDE/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}'), ('GIT_EDITOR', 'false'), ('ANTIGRAVITY_VSCODE_HOST', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/abhishek/.gemini/bin/agy'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('CHROME_DESKTOP', 'antigravity-ide.desktop'), ('OLDPWD', '/home/abhishek/Downloads'), ('ANTIGRAVITY_AUTH_SUCCESS_APP', 'antigravity-ide'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-ff547b4c-1.10-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '2320'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('SYSTEMD_EXEC_PID', '2906'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('ANTIGRAVITY_AGENT', '1'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '10984'), ('NVM_DIR', '/home/abhishek/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:7793'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'dumb'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/abhishek/.gemini/antigravity'), ('WINDOWPATH', '2'), ('ANTIGRAVITY_LS_VERSION', 'cli-2.37.0'), ('PATH', '/home/abhishek/.gemini/antigravity/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2657,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2657'), ('INVOCATION_ID', 'd8853a4ec28349ec8186386f233ef3b3'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('USERPROFILE', '/home/abhishek'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('ANTIGRAVITY_CONVERSATION_ID', '4e36cdfc-b082-4aa3-81f2-c07b268bb7cd'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('ANTIGRAVITY_PROJECT_ID', 'c7477676-5a73-4400-b540-dc37a2c78d61'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:38273'), ('TERMINATOR_UUID', 'urn:uuid:cde6ca0d-5b6b-4fdb-8a46-e35fbf703041'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('ANTIGRAVITY_TRAJECTORY_ID', '28657123-c996-4d43-b1f6-f60b40eec655'), ('PWD', '/home/abhishek/new_course/build/course_ros2_basics'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/abhishek/.config/Antigravity IDE/CachedData/9e3a5da5d6731effd57d47d88bbe5df14ac6ccdd'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:/home/abhishek/gazebo-realsense/build:'), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('AGY_ENABLE_HUB', '1'), ('PYTHONPATH', '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('ANTIGRAVITY_CSRF_TOKEN', 'c260eea3-bb51-4c48-85a8-be2402c4011b'), ('CMAKE_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('VSCODE_PID', '39855')]), 'shell': False}
+[0.097363] (-) TimerEvent: {}
+[0.126104] (course_ros2_basics) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.197560] (-) TimerEvent: {}
+[0.298176] (-) TimerEvent: {}
+[0.398661] (-) TimerEvent: {}
+[0.461696] (course_ros2_basics) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.498845] (-) TimerEvent: {}
+[0.550351] (course_ros2_basics) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.558464] (course_ros2_basics) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.574391] (course_ros2_basics) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.596352] (course_ros2_basics) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.599031] (-) TimerEvent: {}
+[0.640534] (course_ros2_basics) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.699257] (-) TimerEvent: {}
+[0.733240] (course_ros2_basics) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.738051] (course_ros2_basics) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.799452] (-) TimerEvent: {}
+[0.900159] (-) TimerEvent: {}
+[1.001060] (-) TimerEvent: {}
+[1.042953] (course_ros2_basics) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.101267] (-) TimerEvent: {}
+[1.184827] (course_ros2_basics) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[1.201524] (-) TimerEvent: {}
+[1.269644] (course_ros2_basics) StdoutLine: {'line': b'-- Found course_interfaces: 0.0.1 (/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake)\n'}
+[1.301951] (-) TimerEvent: {}
+[1.402795] (-) TimerEvent: {}
+[1.503569] (-) TimerEvent: {}
+[1.575670] (course_ros2_basics) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.603751] (-) TimerEvent: {}
+[1.691228] (course_ros2_basics) StdoutLine: {'line': b'-- Generating done\n'}
+[1.703933] (-) TimerEvent: {}
+[1.740398] (course_ros2_basics) StdoutLine: {'line': b'-- Build files have been written to: /home/abhishek/new_course/build/course_ros2_basics\n'}
+[1.804232] (-) TimerEvent: {}
+[1.817049] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 02_publisher_node\x1b[0m\n'}
+[1.818363] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 05_service_client\x1b[0m\n'}
+[1.819483] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 03_subscriber_node\x1b[0m\n'}
+[1.820065] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 06_action_server\x1b[0m\n'}
+[1.820503] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 04_service_server\x1b[0m\n'}
+[1.820914] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 01_simple_node\x1b[0m\n'}
+[1.821630] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 12_qos_listener\x1b[0m\n'}
+[1.826274] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 07_action_client\x1b[0m\n'}
+[1.826858] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 08_params_node\x1b[0m\n'}
+[1.829266] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 11_qos_talker\x1b[0m\n'}
+[1.829743] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 10_custom_msg_sub\x1b[0m\n'}
+[1.834370] (course_ros2_basics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 09_custom_msg_pub\x1b[0m\n'}
+[1.904407] (-) TimerEvent: {}
+[1.920106] (course_ros2_basics) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/02_publisher_node.dir/src/02_publisher_node.cpp.o\x1b[0m\n'}
+[1.920814] (course_ros2_basics) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/03_subscriber_node.dir/src/03_subscriber_node.cpp.o\x1b[0m\n'}
+[1.922582] (course_ros2_basics) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/12_qos_listener.dir/src/12_qos_listener.cpp.o\x1b[0m\n'}
+[1.923089] (course_ros2_basics) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/01_simple_node.dir/src/01_simple_node.cpp.o\x1b[0m\n'}
+[1.927092] (course_ros2_basics) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/08_params_node.dir/src/08_params_node.cpp.o\x1b[0m\n'}
+[1.929596] (course_ros2_basics) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/05_service_client.dir/src/05_service_client.cpp.o\x1b[0m\n'}
+[1.931282] (course_ros2_basics) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/04_service_server.dir/src/04_service_server.cpp.o\x1b[0m\n'}
+[1.931773] (course_ros2_basics) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/06_action_server.dir/src/06_action_server.cpp.o\x1b[0m\n'}
+[1.939090] (course_ros2_basics) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/11_qos_talker.dir/src/11_qos_talker.cpp.o\x1b[0m\n'}
+[1.939725] (course_ros2_basics) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/09_custom_msg_pub.dir/src/09_custom_msg_pub.cpp.o\x1b[0m\n'}
+[1.940095] (course_ros2_basics) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/10_custom_msg_sub.dir/src/10_custom_msg_sub.cpp.o\x1b[0m\n'}
+[1.940414] (course_ros2_basics) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/07_action_client.dir/src/07_action_client.cpp.o\x1b[0m\n'}
+[2.005278] (-) TimerEvent: {}
+[2.106274] (-) TimerEvent: {}
+[2.208432] (-) TimerEvent: {}
+[2.309234] (-) TimerEvent: {}
+[2.410144] (-) TimerEvent: {}
+[2.511184] (-) TimerEvent: {}
+[2.611908] (-) TimerEvent: {}
+[2.715291] (-) TimerEvent: {}
+[2.816313] (-) TimerEvent: {}
+[2.918205] (-) TimerEvent: {}
+[3.019154] (-) TimerEvent: {}
+[3.121166] (-) TimerEvent: {}
+[3.224111] (-) TimerEvent: {}
+[3.325133] (-) TimerEvent: {}
+[3.429119] (-) TimerEvent: {}
+[3.529937] (-) TimerEvent: {}
+[3.630649] (-) TimerEvent: {}
+[3.731427] (-) TimerEvent: {}
+[3.835906] (-) TimerEvent: {}
+[3.936700] (-) TimerEvent: {}
+[4.043193] (-) TimerEvent: {}
+[4.144132] (-) TimerEvent: {}
+[4.245045] (-) TimerEvent: {}
+[4.349367] (-) TimerEvent: {}
+[4.450501] (-) TimerEvent: {}
+[4.553193] (-) TimerEvent: {}
+[4.656290] (-) TimerEvent: {}
+[4.760181] (-) TimerEvent: {}
+[4.861214] (-) TimerEvent: {}
+[4.964267] (-) TimerEvent: {}
+[5.069221] (-) TimerEvent: {}
+[5.170510] (-) TimerEvent: {}
+[5.272235] (-) TimerEvent: {}
+[5.379184] (-) TimerEvent: {}
+[5.480285] (-) TimerEvent: {}
+[5.582286] (-) TimerEvent: {}
+[5.685215] (-) TimerEvent: {}
+[5.790010] (-) TimerEvent: {}
+[5.891079] (-) TimerEvent: {}
+[5.994953] (-) TimerEvent: {}
+[6.096053] (-) TimerEvent: {}
+[6.201200] (-) TimerEvent: {}
+[6.305369] (-) TimerEvent: {}
+[6.406651] (-) TimerEvent: {}
+[6.509428] (-) TimerEvent: {}
+[6.612198] (-) TimerEvent: {}
+[6.716458] (-) TimerEvent: {}
+[6.818407] (-) TimerEvent: {}
+[6.919926] (-) TimerEvent: {}
+[7.023197] (-) TimerEvent: {}
+[7.125469] (-) TimerEvent: {}
+[7.240220] (-) TimerEvent: {}
+[7.341550] (-) TimerEvent: {}
+[7.479192] (-) TimerEvent: {}
+[7.580457] (-) TimerEvent: {}
+[7.687061] (-) TimerEvent: {}
+[7.790083] (-) TimerEvent: {}
+[7.927050] (-) TimerEvent: {}
+[8.028159] (-) TimerEvent: {}
+[8.131281] (-) TimerEvent: {}
+[8.235229] (-) TimerEvent: {}
+[8.338332] (-) TimerEvent: {}
+[8.441932] (-) TimerEvent: {}
+[8.549479] (-) TimerEvent: {}
+[8.657167] (-) TimerEvent: {}
+[8.769223] (-) TimerEvent: {}
+[8.873214] (-) TimerEvent: {}
+[8.974395] (-) TimerEvent: {}
+[9.077237] (-) TimerEvent: {}
+[9.178455] (-) TimerEvent: {}
+[9.284639] (-) TimerEvent: {}
+[9.387431] (-) TimerEvent: {}
+[9.493196] (-) TimerEvent: {}
+[9.597609] (-) TimerEvent: {}
+[9.708317] (-) TimerEvent: {}
+[9.809511] (-) TimerEvent: {}
+[9.918186] (-) TimerEvent: {}
+[10.030229] (-) TimerEvent: {}
+[10.133224] (-) TimerEvent: {}
+[10.234420] (-) TimerEvent: {}
+[10.337413] (-) TimerEvent: {}
+[10.440500] (-) TimerEvent: {}
+[10.543199] (-) TimerEvent: {}
+[10.650122] (-) TimerEvent: {}
+[10.754278] (-) TimerEvent: {}
+[10.857703] (-) TimerEvent: {}
+[10.961177] (-) TimerEvent: {}
+[11.065223] (-) TimerEvent: {}
+[11.166374] (-) TimerEvent: {}
+[11.270178] (-) TimerEvent: {}
+[11.372299] (-) TimerEvent: {}
+[11.477186] (-) TimerEvent: {}
+[11.582321] (-) TimerEvent: {}
+[11.683672] (-) TimerEvent: {}
+[11.787251] (-) TimerEvent: {}
+[11.889284] (-) TimerEvent: {}
+[11.991868] (-) TimerEvent: {}
+[12.096232] (-) TimerEvent: {}
+[12.201218] (-) TimerEvent: {}
+[12.302408] (-) TimerEvent: {}
+[12.406289] (-) TimerEvent: {}
+[12.510244] (-) TimerEvent: {}
+[12.611371] (-) TimerEvent: {}
+[12.715120] (-) TimerEvent: {}
+[12.819746] (-) TimerEvent: {}
+[12.923210] (-) TimerEvent: {}
+[13.024309] (-) TimerEvent: {}
+[13.127191] (-) TimerEvent: {}
+[13.231182] (-) TimerEvent: {}
+[13.332290] (-) TimerEvent: {}
+[13.434355] (-) TimerEvent: {}
+[13.536301] (-) TimerEvent: {}
+[13.640325] (-) TimerEvent: {}
+[13.745091] (-) TimerEvent: {}
+[13.853115] (-) TimerEvent: {}
+[13.958162] (-) TimerEvent: {}
+[14.059078] (-) TimerEvent: {}
+[14.164298] (-) TimerEvent: {}
+[14.266213] (-) TimerEvent: {}
+[14.379236] (-) TimerEvent: {}
+[14.481747] (-) TimerEvent: {}
+[14.587558] (-) TimerEvent: {}
+[14.688688] (-) TimerEvent: {}
+[14.793114] (-) TimerEvent: {}
+[14.898022] (-) TimerEvent: {}
+[14.999463] (-) TimerEvent: {}
+[15.104221] (-) TimerEvent: {}
+[15.210643] (-) TimerEvent: {}
+[15.312583] (-) TimerEvent: {}
+[15.417131] (-) TimerEvent: {}
+[15.526297] (-) TimerEvent: {}
+[15.630295] (-) TimerEvent: {}
+[15.732172] (-) TimerEvent: {}
+[15.837023] (-) TimerEvent: {}
+[15.941176] (-) TimerEvent: {}
+[16.042093] (-) TimerEvent: {}
+[16.146358] (-) TimerEvent: {}
+[16.250705] (-) TimerEvent: {}
+[16.353697] (-) TimerEvent: {}
+[16.458595] (-) TimerEvent: {}
+[16.559656] (-) TimerEvent: {}
+[16.662235] (-) TimerEvent: {}
+[16.767189] (-) TimerEvent: {}
+[16.868198] (-) TimerEvent: {}
+[16.972096] (-) TimerEvent: {}
+[17.075282] (-) TimerEvent: {}
+[17.176953] (-) TimerEvent: {}
+[17.286212] (-) TimerEvent: {}
+[17.391788] (-) TimerEvent: {}
+[17.494954] (-) TimerEvent: {}
+[17.602785] (-) TimerEvent: {}
+[17.707211] (-) TimerEvent: {}
+[17.811206] (-) TimerEvent: {}
+[17.918227] (-) TimerEvent: {}
+[18.021448] (-) TimerEvent: {}
+[18.124541] (-) TimerEvent: {}
+[18.234483] (-) TimerEvent: {}
+[18.337929] (-) TimerEvent: {}
+[18.439117] (-) TimerEvent: {}
+[18.543205] (-) TimerEvent: {}
+[18.644732] (-) TimerEvent: {}
+[18.749418] (-) TimerEvent: {}
+[18.854915] (-) TimerEvent: {}
+[18.960158] (-) TimerEvent: {}
+[19.065230] (-) TimerEvent: {}
+[19.170205] (-) TimerEvent: {}
+[19.274171] (-) TimerEvent: {}
+[19.377309] (-) TimerEvent: {}
+[19.482483] (-) TimerEvent: {}
+[19.583530] (-) TimerEvent: {}
+[19.686468] (-) TimerEvent: {}
+[19.792627] (-) TimerEvent: {}
+[19.893959] (-) TimerEvent: {}
+[19.995063] (-) TimerEvent: {}
+[20.098611] (-) TimerEvent: {}
+[20.250336] (-) TimerEvent: {}
+[20.374625] (-) TimerEvent: {}
+[20.477726] (-) TimerEvent: {}
+[20.582354] (-) TimerEvent: {}
+[20.685167] (-) TimerEvent: {}
+[20.791156] (-) TimerEvent: {}
+[20.892102] (-) TimerEvent: {}
+[20.994251] (-) TimerEvent: {}
+[21.099228] (-) TimerEvent: {}
+[21.203197] (-) TimerEvent: {}
+[21.304361] (-) TimerEvent: {}
+[21.407196] (-) TimerEvent: {}
+[21.513207] (-) TimerEvent: {}
+[21.615176] (-) TimerEvent: {}
+[21.720392] (-) TimerEvent: {}
+[21.821938] (-) TimerEvent: {}
+[21.925498] (-) TimerEvent: {}
+[22.028189] (-) TimerEvent: {}
+[22.130031] (-) TimerEvent: {}
+[22.197481] (course_ros2_basics) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX executable 01_simple_node\x1b[0m\n'}
+[22.235863] (-) TimerEvent: {}
+[22.340222] (-) TimerEvent: {}
+[22.441746] (-) TimerEvent: {}
+[22.542856] (-) TimerEvent: {}
+[22.647141] (-) TimerEvent: {}
+[22.748600] (-) TimerEvent: {}
+[22.849663] (-) TimerEvent: {}
+[22.904627] (course_ros2_basics) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX executable 08_params_node\x1b[0m\n'}
+[22.949958] (-) TimerEvent: {}
+[23.052588] (-) TimerEvent: {}
+[23.157038] (-) TimerEvent: {}
+[23.260326] (-) TimerEvent: {}
+[23.367322] (-) TimerEvent: {}
+[23.472379] (-) TimerEvent: {}
+[23.576069] (-) TimerEvent: {}
+[23.599179] (course_ros2_basics) StdoutLine: {'line': b'[ 58%] Built target 01_simple_node\n'}
+[23.677565] (-) TimerEvent: {}
+[23.779672] (-) TimerEvent: {}
+[23.882831] (-) TimerEvent: {}
+[23.902715] (course_ros2_basics) StdoutLine: {'line': b'[ 58%] Built target 08_params_node\n'}
+[23.984343] (-) TimerEvent: {}
+[24.087777] (-) TimerEvent: {}
+[24.188597] (-) TimerEvent: {}
+[24.289399] (-) TimerEvent: {}
+[24.390120] (-) TimerEvent: {}
+[24.490828] (-) TimerEvent: {}
+[24.594282] (-) TimerEvent: {}
+[24.696034] (-) TimerEvent: {}
+[24.797336] (-) TimerEvent: {}
+[24.899102] (-) TimerEvent: {}
+[24.960940] (course_ros2_basics) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX executable 05_service_client\x1b[0m\n'}
+[24.999257] (-) TimerEvent: {}
+[25.101293] (-) TimerEvent: {}
+[25.202713] (-) TimerEvent: {}
+[25.304562] (-) TimerEvent: {}
+[25.373337] (course_ros2_basics) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable 04_service_server\x1b[0m\n'}
+[25.407229] (-) TimerEvent: {}
+[25.510836] (-) TimerEvent: {}
+[25.614087] (-) TimerEvent: {}
+[25.716123] (-) TimerEvent: {}
+[25.820239] (-) TimerEvent: {}
+[25.922848] (-) TimerEvent: {}
+[26.001217] (course_ros2_basics) StdoutLine: {'line': b'[ 66%] Built target 05_service_client\n'}
+[26.023138] (-) TimerEvent: {}
+[26.126386] (-) TimerEvent: {}
+[26.229899] (-) TimerEvent: {}
+[26.302446] (course_ros2_basics) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable 06_action_server\x1b[0m\n'}
+[26.330204] (-) TimerEvent: {}
+[26.388365] (course_ros2_basics) StdoutLine: {'line': b'[ 70%] Built target 04_service_server\n'}
+[26.430441] (-) TimerEvent: {}
+[26.531476] (-) TimerEvent: {}
+[26.632722] (-) TimerEvent: {}
+[26.654430] (course_ros2_basics) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable 07_action_client\x1b[0m\n'}
+[26.734192] (-) TimerEvent: {}
+[26.841663] (-) TimerEvent: {}
+[26.947237] (-) TimerEvent: {}
+[27.048484] (-) TimerEvent: {}
+[27.149857] (-) TimerEvent: {}
+[27.251401] (-) TimerEvent: {}
+[27.352793] (-) TimerEvent: {}
+[27.454055] (-) TimerEvent: {}
+[27.555095] (-) TimerEvent: {}
+[27.566683] (course_ros2_basics) StdoutLine: {'line': b'[ 75%] Built target 06_action_server\n'}
+[27.656507] (-) TimerEvent: {}
+[27.758030] (-) TimerEvent: {}
+[27.861318] (-) TimerEvent: {}
+[27.958558] (course_ros2_basics) StdoutLine: {'line': b'[ 75%] Built target 07_action_client\n'}
+[27.961500] (-) TimerEvent: {}
+[28.066878] (-) TimerEvent: {}
+[28.168304] (-) TimerEvent: {}
+[28.273499] (-) TimerEvent: {}
+[28.374559] (-) TimerEvent: {}
+[28.475955] (-) TimerEvent: {}
+[28.577442] (-) TimerEvent: {}
+[28.678734] (-) TimerEvent: {}
+[28.780486] (-) TimerEvent: {}
+[28.881815] (-) TimerEvent: {}
+[28.983611] (-) TimerEvent: {}
+[29.084800] (-) TimerEvent: {}
+[29.186355] (-) TimerEvent: {}
+[29.287551] (-) TimerEvent: {}
+[29.388436] (-) TimerEvent: {}
+[29.416224] (course_ros2_basics) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX executable 09_custom_msg_pub\x1b[0m\n'}
+[29.488756] (-) TimerEvent: {}
+[29.590325] (-) TimerEvent: {}
+[29.691268] (-) TimerEvent: {}
+[29.792652] (-) TimerEvent: {}
+[29.894012] (-) TimerEvent: {}
+[29.995049] (-) TimerEvent: {}
+[30.096445] (-) TimerEvent: {}
+[30.103239] (course_ros2_basics) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable 11_qos_talker\x1b[0m\n'}
+[30.172937] (course_ros2_basics) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable 02_publisher_node\x1b[0m\n'}
+[30.196894] (-) TimerEvent: {}
+[30.297715] (-) TimerEvent: {}
+[30.398667] (-) TimerEvent: {}
+[30.425105] (course_ros2_basics) StdoutLine: {'line': b'[ 87%] Built target 09_custom_msg_pub\n'}
+[30.498900] (-) TimerEvent: {}
+[30.599871] (-) TimerEvent: {}
+[30.700791] (-) TimerEvent: {}
+[30.801941] (-) TimerEvent: {}
+[30.902967] (-) TimerEvent: {}
+[31.003933] (-) TimerEvent: {}
+[31.024737] (course_ros2_basics) StdoutLine: {'line': b'[ 87%] Built target 11_qos_talker\n'}
+[31.104180] (-) TimerEvent: {}
+[31.107530] (course_ros2_basics) StdoutLine: {'line': b'[ 87%] Built target 02_publisher_node\n'}
+[31.204430] (-) TimerEvent: {}
+[31.305411] (-) TimerEvent: {}
+[31.406423] (-) TimerEvent: {}
+[31.507198] (-) TimerEvent: {}
+[31.607808] (-) TimerEvent: {}
+[31.708515] (-) TimerEvent: {}
+[31.809251] (-) TimerEvent: {}
+[31.912134] (-) TimerEvent: {}
+[32.012924] (-) TimerEvent: {}
+[32.113762] (-) TimerEvent: {}
+[32.214787] (-) TimerEvent: {}
+[32.315757] (-) TimerEvent: {}
+[32.417213] (-) TimerEvent: {}
+[32.519459] (-) TimerEvent: {}
+[32.620370] (-) TimerEvent: {}
+[32.721804] (-) TimerEvent: {}
+[32.824207] (-) TimerEvent: {}
+[32.925235] (-) TimerEvent: {}
+[33.028238] (-) TimerEvent: {}
+[33.132648] (-) TimerEvent: {}
+[33.233436] (-) TimerEvent: {}
+[33.334382] (-) TimerEvent: {}
+[33.435259] (-) TimerEvent: {}
+[33.535900] (-) TimerEvent: {}
+[33.636682] (-) TimerEvent: {}
+[33.737401] (-) TimerEvent: {}
+[33.838115] (-) TimerEvent: {}
+[33.938747] (-) TimerEvent: {}
+[34.039503] (-) TimerEvent: {}
+[34.140138] (-) TimerEvent: {}
+[34.240955] (-) TimerEvent: {}
+[34.342112] (-) TimerEvent: {}
+[34.443472] (-) TimerEvent: {}
+[34.544631] (-) TimerEvent: {}
+[34.645705] (-) TimerEvent: {}
+[34.746806] (-) TimerEvent: {}
+[34.847944] (-) TimerEvent: {}
+[34.950212] (-) TimerEvent: {}
+[35.051180] (-) TimerEvent: {}
+[35.152055] (-) TimerEvent: {}
+[35.253189] (-) TimerEvent: {}
+[35.354044] (-) TimerEvent: {}
+[35.454789] (-) TimerEvent: {}
+[35.555533] (-) TimerEvent: {}
+[35.656411] (-) TimerEvent: {}
+[35.757483] (-) TimerEvent: {}
+[35.858508] (-) TimerEvent: {}
+[35.959532] (-) TimerEvent: {}
+[36.062189] (-) TimerEvent: {}
+[36.166667] (-) TimerEvent: {}
+[36.267799] (-) TimerEvent: {}
+[36.368888] (-) TimerEvent: {}
+[36.469644] (-) TimerEvent: {}
+[36.570481] (-) TimerEvent: {}
+[36.671498] (-) TimerEvent: {}
+[36.772356] (-) TimerEvent: {}
+[36.873289] (-) TimerEvent: {}
+[36.974263] (-) TimerEvent: {}
+[37.075411] (-) TimerEvent: {}
+[37.176517] (-) TimerEvent: {}
+[37.277963] (-) TimerEvent: {}
+[37.378926] (-) TimerEvent: {}
+[37.480031] (-) TimerEvent: {}
+[37.581145] (-) TimerEvent: {}
+[37.682491] (-) TimerEvent: {}
+[37.783806] (-) TimerEvent: {}
+[37.885018] (-) TimerEvent: {}
+[37.985931] (-) TimerEvent: {}
+[38.086779] (-) TimerEvent: {}
+[38.187766] (-) TimerEvent: {}
+[38.288559] (-) TimerEvent: {}
+[38.389289] (-) TimerEvent: {}
+[38.490029] (-) TimerEvent: {}
+[38.590678] (-) TimerEvent: {}
+[38.691610] (-) TimerEvent: {}
+[38.792806] (-) TimerEvent: {}
+[38.893444] (-) TimerEvent: {}
+[38.994199] (-) TimerEvent: {}
+[39.095080] (-) TimerEvent: {}
+[39.196099] (-) TimerEvent: {}
+[39.296917] (-) TimerEvent: {}
+[39.397768] (-) TimerEvent: {}
+[39.498360] (-) TimerEvent: {}
+[39.598903] (-) TimerEvent: {}
+[39.699458] (-) TimerEvent: {}
+[39.800029] (-) TimerEvent: {}
+[39.900584] (-) TimerEvent: {}
+[40.001110] (-) TimerEvent: {}
+[40.101759] (-) TimerEvent: {}
+[40.202511] (-) TimerEvent: {}
+[40.303204] (-) TimerEvent: {}
+[40.403774] (-) TimerEvent: {}
+[40.504372] (-) TimerEvent: {}
+[40.605043] (-) TimerEvent: {}
+[40.705665] (-) TimerEvent: {}
+[40.806290] (-) TimerEvent: {}
+[40.907016] (-) TimerEvent: {}
+[41.007911] (-) TimerEvent: {}
+[41.108915] (-) TimerEvent: {}
+[41.209733] (-) TimerEvent: {}
+[41.310678] (-) TimerEvent: {}
+[41.411473] (-) TimerEvent: {}
+[41.512308] (-) TimerEvent: {}
+[41.612847] (-) TimerEvent: {}
+[41.713435] (-) TimerEvent: {}
+[41.814148] (-) TimerEvent: {}
+[41.914825] (-) TimerEvent: {}
+[42.015799] (-) TimerEvent: {}
+[42.116669] (-) TimerEvent: {}
+[42.217549] (-) TimerEvent: {}
+[42.318544] (-) TimerEvent: {}
+[42.419648] (-) TimerEvent: {}
+[42.520382] (-) TimerEvent: {}
+[42.621183] (-) TimerEvent: {}
+[42.722089] (-) TimerEvent: {}
+[42.823023] (-) TimerEvent: {}
+[42.923925] (-) TimerEvent: {}
+[43.025084] (-) TimerEvent: {}
+[43.040476] (course_ros2_basics) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking CXX executable 10_custom_msg_sub\x1b[0m\n'}
+[43.125452] (-) TimerEvent: {}
+[43.226577] (-) TimerEvent: {}
+[43.327364] (-) TimerEvent: {}
+[43.389876] (course_ros2_basics) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable 03_subscriber_node\x1b[0m\n'}
+[43.427533] (-) TimerEvent: {}
+[43.528093] (-) TimerEvent: {}
+[43.589329] (course_ros2_basics) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable 12_qos_listener\x1b[0m\n'}
+[43.628333] (-) TimerEvent: {}
+[43.728890] (-) TimerEvent: {}
+[43.829613] (-) TimerEvent: {}
+[43.931011] (-) TimerEvent: {}
+[44.031931] (-) TimerEvent: {}
+[44.132741] (-) TimerEvent: {}
+[44.196090] (course_ros2_basics) StdoutLine: {'line': b'[100%] Built target 10_custom_msg_sub\n'}
+[44.232941] (-) TimerEvent: {}
+[44.333740] (-) TimerEvent: {}
+[44.434512] (-) TimerEvent: {}
+[44.535551] (-) TimerEvent: {}
+[44.636338] (-) TimerEvent: {}
+[44.706807] (course_ros2_basics) StdoutLine: {'line': b'[100%] Built target 03_subscriber_node\n'}
+[44.736529] (-) TimerEvent: {}
+[44.837125] (-) TimerEvent: {}
+[44.897203] (course_ros2_basics) StdoutLine: {'line': b'[100%] Built target 12_qos_listener\n'}
+[44.937334] (-) TimerEvent: {}
+[44.980812] (course_ros2_basics) CommandEnded: {'returncode': 0}
+[45.025238] (course_ros2_basics) JobProgress: {'identifier': 'course_ros2_basics', 'progress': 'install'}
+[45.037578] (-) TimerEvent: {}
+[45.052083] (course_ros2_basics) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abhishek/new_course/build/course_ros2_basics'], 'cwd': '/home/abhishek/new_course/build/course_ros2_basics', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/abhishek/Downloads/Antigravity IDE'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'abhishek'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd", "stepIndex":143, "toolCall":{"id":"call_3425864877951023543", "name":"run_command", "argumentsJson":"{\\"BypassSandbox\\":true,\\"CommandLine\\":\\"colcon build --packages-select course_ros2_basics\\",\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Rebuild course_ros2_basics package\\"}"}}, "conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd", "stepIndex":143, "rootConversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd", "contentKind":"CONTENT_KIND_CONVERSATION"}'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/home/abhishek/Downloads/Antigravity IDE/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}'), ('GIT_EDITOR', 'false'), ('ANTIGRAVITY_VSCODE_HOST', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/abhishek/.gemini/bin/agy'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('CHROME_DESKTOP', 'antigravity-ide.desktop'), ('OLDPWD', '/home/abhishek/Downloads'), ('ANTIGRAVITY_AUTH_SUCCESS_APP', 'antigravity-ide'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-ff547b4c-1.10-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '2320'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('SYSTEMD_EXEC_PID', '2906'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('ANTIGRAVITY_AGENT', '1'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '10984'), ('NVM_DIR', '/home/abhishek/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:7793'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'dumb'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/abhishek/.gemini/antigravity'), ('WINDOWPATH', '2'), ('ANTIGRAVITY_LS_VERSION', 'cli-2.37.0'), ('PATH', '/home/abhishek/.gemini/antigravity/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2657,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2657'), ('INVOCATION_ID', 'd8853a4ec28349ec8186386f233ef3b3'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('USERPROFILE', '/home/abhishek'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('ANTIGRAVITY_CONVERSATION_ID', '4e36cdfc-b082-4aa3-81f2-c07b268bb7cd'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('ANTIGRAVITY_PROJECT_ID', 'c7477676-5a73-4400-b540-dc37a2c78d61'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:38273'), ('TERMINATOR_UUID', 'urn:uuid:cde6ca0d-5b6b-4fdb-8a46-e35fbf703041'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('ANTIGRAVITY_TRAJECTORY_ID', '28657123-c996-4d43-b1f6-f60b40eec655'), ('PWD', '/home/abhishek/new_course/build/course_ros2_basics'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/abhishek/.config/Antigravity IDE/CachedData/9e3a5da5d6731effd57d47d88bbe5df14ac6ccdd'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:/home/abhishek/gazebo-realsense/build:'), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('AGY_ENABLE_HUB', '1'), ('PYTHONPATH', '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('ANTIGRAVITY_CSRF_TOKEN', 'c260eea3-bb51-4c48-85a8-be2402c4011b'), ('CMAKE_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('VSCODE_PID', '39855')]), 'shell': False}
+[45.076915] (course_ros2_basics) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[45.079102] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/01_simple_node\n'}
+[45.080853] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/01_simple_node" to ""\n'}
+[45.082079] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/02_publisher_node\n'}
+[45.086150] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/02_publisher_node" to ""\n'}
+[45.086849] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/03_subscriber_node\n'}
+[45.099233] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/03_subscriber_node" to ""\n'}
+[45.100582] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/04_service_server\n'}
+[45.102361] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/04_service_server" to ""\n'}
+[45.102849] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/05_service_client\n'}
+[45.104496] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/05_service_client" to ""\n'}
+[45.105352] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/06_action_server\n'}
+[45.106854] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/06_action_server" to ""\n'}
+[45.107624] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/07_action_client\n'}
+[45.109942] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/07_action_client" to ""\n'}
+[45.110664] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/08_params_node\n'}
+[45.111779] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/08_params_node" to ""\n'}
+[45.112624] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/09_custom_msg_pub\n'}
+[45.115427] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/09_custom_msg_pub" to ""\n'}
+[45.116322] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/10_custom_msg_sub\n'}
+[45.124535] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/10_custom_msg_sub" to ""\n'}
+[45.125326] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/11_qos_talker\n'}
+[45.127825] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/11_qos_talker" to ""\n'}
+[45.128692] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/12_qos_listener\n'}
+[45.136285] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/12_qos_listener" to ""\n'}
+[45.136657] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch\n'}
+[45.136938] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/basics_demo.launch.py\n'}
+[45.137364] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/__pycache__\n'}
+[45.137554] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/__pycache__/basics_demo.launch.cpython-310.pyc\n'}
+[45.137697] (-) TimerEvent: {}
+[45.137930] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/config\n'}
+[45.138114] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/config/robot_params.yaml\n'}
+[45.138615] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/package_run_dependencies/course_ros2_basics\n'}
+[45.138788] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/parent_prefix_path/course_ros2_basics\n'}
+[45.139606] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/ament_prefix_path.sh\n'}
+[45.139829] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/ament_prefix_path.dsv\n'}
+[45.140255] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/path.sh\n'}
+[45.140463] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/path.dsv\n'}
+[45.140845] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.bash\n'}
+[45.141005] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.sh\n'}
+[45.141185] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.zsh\n'}
+[45.141289] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.dsv\n'}
+[45.141499] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.dsv\n'}
+[45.142201] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/packages/course_ros2_basics\n'}
+[45.142482] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/cmake/course_ros2_basicsConfig.cmake\n'}
+[45.142617] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/cmake/course_ros2_basicsConfig-version.cmake\n'}
+[45.142732] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.xml\n'}
+[45.148915] (course_ros2_basics) CommandEnded: {'returncode': 0}
+[45.237967] (-) TimerEvent: {}
+[45.240998] (course_ros2_basics) JobEnded: {'identifier': 'course_ros2_basics', 'rc': 0}
+[45.244204] (-) EventReactorShutdown: {}

@@ -1,0 +1,83 @@
+[0.036s] Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_tf2_and_urdf -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_tf2_and_urdf
+[0.217s] -- The C compiler identification is GNU 9.5.0
+[0.391s] -- The CXX compiler identification is GNU 9.5.0
+[0.423s] -- Detecting C compiler ABI info
+[0.668s] -- Detecting C compiler ABI info - done
+[0.697s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[0.698s] -- Detecting C compile features
+[0.700s] -- Detecting C compile features - done
+[0.712s] -- Detecting CXX compiler ABI info
+[1.012s] -- Detecting CXX compiler ABI info - done
+[1.039s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[1.040s] -- Detecting CXX compile features
+[1.041s] -- Detecting CXX compile features - done
+[1.052s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.615s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.118s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.299s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.315s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.341s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.377s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.426s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.586s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.596s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.957s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.069s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.218s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.259s] -- Looking for pthread.h
+[3.565s] -- Looking for pthread.h - found
+[3.566s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.867s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.872s] -- Found Threads: TRUE  
+[4.056s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[4.101s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[4.142s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[4.786s] -- Configuring done
+[4.875s] -- Generating done
+[4.915s] -- Build files have been written to: /home/abhishek/new_course/build/course_tf2_and_urdf
+[4.959s] Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_tf2_and_urdf -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_tf2_and_urdf
+[4.967s] Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_tf2_and_urdf -- -j16 -l16
+[5.202s] [ 16%] [32mBuilding CXX object CMakeFiles/dynamic_tf_broadcaster.dir/src/dynamic_tf_broadcaster.cpp.o[0m
+[5.204s] [ 33%] [32mBuilding CXX object CMakeFiles/static_tf_broadcaster.dir/src/static_tf_broadcaster.cpp.o[0m
+[5.210s] [ 50%] [32mBuilding CXX object CMakeFiles/tf_listener.dir/src/tf_listener.cpp.o[0m
+[31.066s] [ 66%] [32m[1mLinking CXX executable tf_listener[0m
+[32.353s] [ 66%] Built target tf_listener
+[33.547s] [ 83%] [32m[1mLinking CXX executable dynamic_tf_broadcaster[0m
+[35.256s] [ 83%] Built target dynamic_tf_broadcaster
+[37.141s] [100%] [32m[1mLinking CXX executable static_tf_broadcaster[0m
+[39.040s] [100%] Built target static_tf_broadcaster
+[39.166s] Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_tf2_and_urdf -- -j16 -l16
+[39.183s] Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_tf2_and_urdf
+[39.222s] -- Install configuration: ""
+[39.223s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/static_tf_broadcaster
+[39.228s] -- Set runtime path of "/home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/static_tf_broadcaster" to ""
+[39.229s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/dynamic_tf_broadcaster
+[39.233s] -- Set runtime path of "/home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/dynamic_tf_broadcaster" to ""
+[39.234s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/tf_listener
+[39.237s] -- Set runtime path of "/home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/tf_listener" to ""
+[39.238s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf
+[39.239s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf/wheel_macro.xacro
+[39.240s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf/02_modular_robot.urdf.xacro
+[39.241s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf/01_simple_robot.urdf
+[39.242s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch
+[39.243s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/__pycache__
+[39.244s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/__pycache__/view_urdf.launch.cpython-310.pyc
+[39.245s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/__pycache__/view_xacro.launch.cpython-310.pyc
+[39.246s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/view_xacro.launch.py
+[39.248s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/view_urdf.launch.py
+[39.249s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/ament_index/resource_index/package_run_dependencies/course_tf2_and_urdf
+[39.251s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/ament_index/resource_index/parent_prefix_path/course_tf2_and_urdf
+[39.257s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/ament_prefix_path.sh
+[39.258s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/ament_prefix_path.dsv
+[39.258s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/path.sh
+[39.259s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/path.dsv
+[39.260s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.bash
+[39.261s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.sh
+[39.262s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.zsh
+[39.263s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.dsv
+[39.264s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.dsv
+[39.264s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/ament_index/resource_index/packages/course_tf2_and_urdf
+[39.265s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/cmake/course_tf2_and_urdfConfig.cmake
+[39.266s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/cmake/course_tf2_and_urdfConfig-version.cmake
+[39.266s] -- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.xml
+[39.280s] Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_tf2_and_urdf

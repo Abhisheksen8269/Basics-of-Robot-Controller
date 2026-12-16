@@ -1,0 +1,17 @@
+{
+    "cmake.sourceDirectory": "/home/abhishek/new_course/src/my_robot_controller",
+    "python.autoComplete.extraPaths": [
+        "/home/abhishek/ros2_ws/build/pseudo_rgbd_slam",
+        "/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages",
+        "/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/abhishek/ros2_ws/build/pseudo_rgbd_slam",
+        "/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages",
+        "/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

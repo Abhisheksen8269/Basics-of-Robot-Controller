@@ -1,0 +1,32 @@
+[0.040s] Invoking command in '/home/abhishek/new_course/build/course_advanced_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_advanced_nodes -- -j16 -l16
+[0.122s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.472s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.553s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.559s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.575s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.600s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.634s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.705s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.708s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.054s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.162s] -- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+[1.215s] -- Found rclcpp_lifecycle: 16.0.19 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[1.525s] -- Configuring done
+[1.574s] -- Generating done
+[1.592s] -- Build files have been written to: /home/abhishek/new_course/build/course_advanced_nodes
+[1.664s] [35m[1mConsolidate compiler generated dependencies of target fake_lidar_node[0m
+[1.665s] [35m[1mConsolidate compiler generated dependencies of target course_components[0m
+[1.666s] [35m[1mConsolidate compiler generated dependencies of target obstacle_avoider_node[0m
+[1.667s] [35m[1mConsolidate compiler generated dependencies of target motor_driver_node[0m
+[1.667s] [35m[1mConsolidate compiler generated dependencies of target lifecycle_sensor_node[0m
+[1.713s] [ 18%] Built target motor_driver_node
+[1.713s] [ 27%] [32mBuilding CXX object CMakeFiles/course_components.dir/src/sensor_component.cpp.o[0m
+[1.714s] [ 36%] [32mBuilding CXX object CMakeFiles/lifecycle_sensor_node.dir/src/lifecycle_sensor_node.cpp.o[0m
+[1.716s] [ 45%] [32mBuilding CXX object CMakeFiles/fake_lidar_node.dir/src/fake_lidar_node.cpp.o[0m
+[1.722s] [ 63%] Built target obstacle_avoider_node
+[2.313s] [ 72%] [32m[1mLinking CXX shared library libcourse_components.so[0m
+[2.410s] [ 81%] [32m[1mLinking CXX executable fake_lidar_node[0m
+[2.475s] [ 90%] [32m[1mLinking CXX executable lifecycle_sensor_node[0m
+[3.156s] [ 90%] Built target fake_lidar_node
+[3.176s] [ 90%] Built target lifecycle_sensor_node
+[3.570s] [100%] Built target course_components

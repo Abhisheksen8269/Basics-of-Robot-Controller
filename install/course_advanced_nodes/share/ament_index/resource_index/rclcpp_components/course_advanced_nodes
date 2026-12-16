@@ -1,0 +1,2 @@
+course_advanced_nodes::SensorComponent;lib/libcourse_components.so
+course_advanced_nodes::ProcessorComponent;lib/libcourse_components.so

@@ -1,0 +1,8 @@
+{
+  "package_name": "course_interfaces",
+  "non_idl_tuples": [
+    "/home/abhishek/new_course/src/course_interfaces:msg/RobotStatus.msg",
+    "/home/abhishek/new_course/src/course_interfaces:srv/SetSpeed.srv",
+    "/home/abhishek/new_course/src/course_interfaces:action/MoveDistance.action"
+  ]
+}

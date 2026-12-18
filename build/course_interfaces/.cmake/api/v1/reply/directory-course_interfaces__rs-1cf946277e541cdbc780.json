@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "course_interfaces__rs",
+		"source" : "/home/abhishek/new_course/build/course_interfaces/course_interfaces__rs"
+	}
+}

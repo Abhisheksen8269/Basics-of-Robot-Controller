@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-2fdb3e8da270f7abd1bb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "course_advanced_nodes",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "course_advanced_nodes_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-course_advanced_nodes_uninstall-8521d320211dcfa0a44e.json",
+					"name" : "course_advanced_nodes_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "course_components::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-course_components-0617000b559b368c8d2c.json",
+					"name" : "course_components",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fake_lidar_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fake_lidar_node-7e72d1a58669aeacdfe3.json",
+					"name" : "fake_lidar_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lifecycle_sensor_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lifecycle_sensor_node-fd898af5146a8a50f812.json",
+					"name" : "lifecycle_sensor_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "motor_driver_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-motor_driver_node-53f8e7e75d6a9418893d.json",
+					"name" : "motor_driver_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "obstacle_avoider_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-obstacle_avoider_node-87511273c62154005615.json",
+					"name" : "obstacle_avoider_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e0df80c5ba06e5dfec10.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/abhishek/new_course/build/course_advanced_nodes",
+		"source" : "/home/abhishek/new_course/src/course_advanced_nodes"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

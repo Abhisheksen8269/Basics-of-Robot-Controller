@@ -1,0 +1,368 @@
+[0.445s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'course_interfaces', 'course_ros2_basics', 'course_tf2_and_urdf', 'course_advanced_nodes']
+[0.446s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['course_interfaces', 'course_ros2_basics', 'course_tf2_and_urdf', 'course_advanced_nodes'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x783d33e191b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x783d33f16c20>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x783d33f16c20>>, mixin_verb=('build',))
+[1.191s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.193s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.193s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/abhishek/new_course'
+[1.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['ignore', 'ignore_ament_install']
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'ignore'
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'ignore_ament_install'
+[1.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['colcon_pkg']
+[1.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'colcon_pkg'
+[1.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['colcon_meta']
+[1.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'colcon_meta'
+[1.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['ros']
+[1.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'ros'
+[1.286s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_advanced_nodes' with type 'ros.ament_cmake' and name 'course_advanced_nodes'
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'ignore'
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'ignore_ament_install'
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['colcon_pkg']
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'colcon_pkg'
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['colcon_meta']
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'colcon_meta'
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['ros']
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'ros'
+[1.288s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_interfaces' with type 'ros.ament_cmake' and name 'course_interfaces'
+[1.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['ignore', 'ignore_ament_install']
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'ignore'
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'ignore_ament_install'
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['colcon_pkg']
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'colcon_pkg'
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['colcon_meta']
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'colcon_meta'
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['ros']
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'ros'
+[1.291s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_ros2_basics' with type 'ros.ament_cmake' and name 'course_ros2_basics'
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['ignore', 'ignore_ament_install']
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'ignore'
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'ignore_ament_install'
+[1.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['colcon_pkg']
+[1.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'colcon_pkg'
+[1.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['colcon_meta']
+[1.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'colcon_meta'
+[1.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['ros']
+[1.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'ros'
+[1.294s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_tf2_and_urdf' with type 'ros.ament_cmake' and name 'course_tf2_and_urdf'
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore'
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore_ament_install'
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_pkg']
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_pkg'
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_meta']
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_meta'
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ros']
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ros'
+[1.296s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_controller' with type 'ros.ament_cmake' and name 'my_robot_controller'
+[1.296s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.346s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'my_robot_controller' in 'src/my_robot_controller'
+[1.347s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.348s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.354s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/abhishek/ros2_ws/install
+[1.361s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 482 installed packages in /opt/ros/humble
+[1.367s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.550s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'cmake_args' from command line to 'None'
+[1.550s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'cmake_target' from command line to 'None'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'cmake_clean_cache' from command line to 'False'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'cmake_clean_first' from command line to 'False'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'cmake_force_configure' from command line to 'False'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'ament_cmake_args' from command line to 'None'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'catkin_cmake_args' from command line to 'None'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_advanced_nodes' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.551s] DEBUG:colcon.colcon_core.verb:Building package 'course_advanced_nodes' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhishek/new_course/build/course_advanced_nodes', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhishek/new_course/install/course_advanced_nodes', 'merge_install': False, 'path': '/home/abhishek/new_course/src/course_advanced_nodes', 'symlink_install': False, 'test_result_base': None}
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'cmake_args' from command line to 'None'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'cmake_target' from command line to 'None'
+[1.551s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.552s] DEBUG:colcon.colcon_core.verb:Building package 'course_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhishek/new_course/build/course_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhishek/new_course/install/course_interfaces', 'merge_install': False, 'path': '/home/abhishek/new_course/src/course_interfaces', 'symlink_install': False, 'test_result_base': None}
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_args' from command line to 'None'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_target' from command line to 'None'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_clean_cache' from command line to 'False'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_clean_first' from command line to 'False'
+[1.552s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_force_configure' from command line to 'False'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'ament_cmake_args' from command line to 'None'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'catkin_cmake_args' from command line to 'None'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.553s] DEBUG:colcon.colcon_core.verb:Building package 'course_tf2_and_urdf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhishek/new_course/build/course_tf2_and_urdf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhishek/new_course/install/course_tf2_and_urdf', 'merge_install': False, 'path': '/home/abhishek/new_course/src/course_tf2_and_urdf', 'symlink_install': False, 'test_result_base': None}
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'cmake_args' from command line to 'None'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'cmake_target' from command line to 'None'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'cmake_clean_cache' from command line to 'False'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'cmake_clean_first' from command line to 'False'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'cmake_force_configure' from command line to 'False'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'ament_cmake_args' from command line to 'None'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'catkin_cmake_args' from command line to 'None'
+[1.553s] Level 5:colcon.colcon_core.verb:set package 'course_ros2_basics' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.553s] DEBUG:colcon.colcon_core.verb:Building package 'course_ros2_basics' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhishek/new_course/build/course_ros2_basics', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhishek/new_course/install/course_ros2_basics', 'merge_install': False, 'path': '/home/abhishek/new_course/src/course_ros2_basics', 'symlink_install': False, 'test_result_base': None}
+[1.554s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.555s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.556s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhishek/new_course/src/course_interfaces' with build type 'ament_cmake'
+[1.556s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhishek/new_course/src/course_interfaces'
+[1.561s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.561s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.562s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.572s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhishek/new_course/src/course_advanced_nodes' with build type 'ament_cmake'
+[1.572s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhishek/new_course/src/course_advanced_nodes'
+[1.573s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.573s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.584s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhishek/new_course/src/course_tf2_and_urdf' with build type 'ament_cmake'
+[1.584s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhishek/new_course/src/course_tf2_and_urdf'
+[1.584s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.585s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.604s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_interfaces -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_interfaces
+[1.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_advanced_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_advanced_nodes -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_advanced_nodes
+[1.621s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_tf2_and_urdf -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_tf2_and_urdf
+[6.242s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_advanced_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_advanced_nodes -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_advanced_nodes
+[6.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_advanced_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_advanced_nodes -- -j16 -l16
+[6.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_tf2_and_urdf -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_tf2_and_urdf
+[6.553s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_tf2_and_urdf -- -j16 -l16
+[8.670s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_interfaces -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_interfaces
+[8.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_interfaces -- -j16 -l16
+[38.064s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_interfaces -- -j16 -l16
+[38.174s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_interfaces
+[38.775s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_interfaces
+[38.771s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_interfaces)
+[38.927s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces' for CMake module files
+[38.937s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces' for CMake config files
+[38.945s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_interfaces', 'cmake_prefix_path')
+[38.956s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/cmake_prefix_path.ps1'
+[39.007s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/cmake_prefix_path.dsv'
+[39.021s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/cmake_prefix_path.sh'
+[39.042s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/lib'
+[39.047s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_interfaces', 'ld_library_path_lib')
+[39.049s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/ld_library_path_lib.ps1'
+[39.062s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/ld_library_path_lib.dsv'
+[39.067s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/ld_library_path_lib.sh'
+[39.084s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/bin'
+[39.086s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/lib/pkgconfig/course_interfaces.pc'
+[39.101s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/lib/python3.10/site-packages'
+[39.110s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/bin'
+[39.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.ps1'
+[39.127s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.dsv'
+[39.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.sh'
+[39.153s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.bash'
+[39.165s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.zsh'
+[39.195s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_interfaces/share/colcon-core/packages/course_interfaces)
+[39.238s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_interfaces)
+[39.251s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces' for CMake module files
+[39.264s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces' for CMake config files
+[39.268s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_interfaces', 'cmake_prefix_path')
+[39.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/cmake_prefix_path.ps1'
+[39.281s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/cmake_prefix_path.dsv'
+[39.285s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/cmake_prefix_path.sh'
+[39.311s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/lib'
+[39.312s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_interfaces', 'ld_library_path_lib')
+[39.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/ld_library_path_lib.ps1'
+[39.341s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/ld_library_path_lib.dsv'
+[39.354s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/hook/ld_library_path_lib.sh'
+[39.364s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/bin'
+[39.366s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/lib/pkgconfig/course_interfaces.pc'
+[39.373s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/lib/python3.10/site-packages'
+[39.380s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_interfaces/bin'
+[39.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.ps1'
+[39.399s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.dsv'
+[39.409s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.sh'
+[39.422s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.bash'
+[39.427s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.zsh'
+[39.431s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_interfaces/share/colcon-core/packages/course_interfaces)
+[39.451s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhishek/new_course/src/course_ros2_basics' with build type 'ament_cmake'
+[39.452s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhishek/new_course/src/course_ros2_basics'
+[39.457s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[39.458s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[39.642s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_ros2_basics': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/abhishek/new_course/src/course_ros2_basics -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_ros2_basics
+[40.753s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_tf2_and_urdf -- -j16 -l16
+[40.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_tf2_and_urdf
+[40.860s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_tf2_and_urdf)
+[40.864s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf' for CMake module files
+[40.867s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_tf2_and_urdf
+[40.870s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf' for CMake config files
+[40.872s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_tf2_and_urdf', 'cmake_prefix_path')
+[40.875s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.ps1'
+[40.878s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.dsv'
+[40.881s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.sh'
+[40.885s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib'
+[40.886s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/bin'
+[40.886s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib/pkgconfig/course_tf2_and_urdf.pc'
+[40.887s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib/python3.10/site-packages'
+[40.889s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/bin'
+[40.892s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.ps1'
+[40.897s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.dsv'
+[40.899s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.sh'
+[40.901s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.bash'
+[40.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.zsh'
+[40.908s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_tf2_and_urdf/share/colcon-core/packages/course_tf2_and_urdf)
+[40.914s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_tf2_and_urdf)
+[40.915s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf' for CMake module files
+[40.918s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf' for CMake config files
+[40.920s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_tf2_and_urdf', 'cmake_prefix_path')
+[40.922s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.ps1'
+[40.925s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.dsv'
+[40.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.sh'
+[40.933s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib'
+[40.933s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/bin'
+[40.934s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib/pkgconfig/course_tf2_and_urdf.pc'
+[40.935s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib/python3.10/site-packages'
+[40.936s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/bin'
+[40.939s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.ps1'
+[40.945s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.dsv'
+[40.951s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.sh'
+[40.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.bash'
+[40.961s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.zsh'
+[40.965s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_tf2_and_urdf/share/colcon-core/packages/course_tf2_and_urdf)
+[47.643s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_ros2_basics' returned '0': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/abhishek/new_course/src/course_ros2_basics -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_ros2_basics
+[47.651s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_ros2_basics': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/abhishek/new_course/build/course_ros2_basics -- -j16 -l16
+[70.673s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_advanced_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_advanced_nodes -- -j16 -l16
+[70.733s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_advanced_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_advanced_nodes
+[70.993s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_advanced_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_advanced_nodes
+[70.999s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_advanced_nodes)
+[71.025s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes' for CMake module files
+[71.037s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes' for CMake config files
+[71.042s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_advanced_nodes', 'cmake_prefix_path')
+[71.045s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/cmake_prefix_path.ps1'
+[71.054s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/cmake_prefix_path.dsv'
+[71.066s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/cmake_prefix_path.sh'
+[71.080s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/lib'
+[71.081s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_advanced_nodes', 'ld_library_path_lib')
+[71.084s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/ld_library_path_lib.ps1'
+[71.089s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/ld_library_path_lib.dsv'
+[71.092s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/ld_library_path_lib.sh'
+[71.095s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/bin'
+[71.096s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/lib/pkgconfig/course_advanced_nodes.pc'
+[71.110s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/lib/python3.10/site-packages'
+[71.115s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/bin'
+[71.121s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.ps1'
+[71.130s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.dsv'
+[71.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.sh'
+[71.140s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.bash'
+[71.148s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.zsh'
+[71.161s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_advanced_nodes/share/colcon-core/packages/course_advanced_nodes)
+[71.167s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_advanced_nodes)
+[71.169s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes' for CMake module files
+[71.172s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes' for CMake config files
+[71.173s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_advanced_nodes', 'cmake_prefix_path')
+[71.175s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/cmake_prefix_path.ps1'
+[71.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/cmake_prefix_path.dsv'
+[71.187s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/cmake_prefix_path.sh'
+[71.193s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/lib'
+[71.196s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_advanced_nodes', 'ld_library_path_lib')
+[71.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/ld_library_path_lib.ps1'
+[71.206s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/ld_library_path_lib.dsv'
+[71.208s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/hook/ld_library_path_lib.sh'
+[71.215s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/bin'
+[71.216s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/lib/pkgconfig/course_advanced_nodes.pc'
+[71.218s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/lib/python3.10/site-packages'
+[71.224s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_advanced_nodes/bin'
+[71.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.ps1'
+[71.246s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.dsv'
+[71.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.sh'
+[71.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.bash'
+[71.291s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.zsh'
+[71.298s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_advanced_nodes/share/colcon-core/packages/course_advanced_nodes)
+[122.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_ros2_basics' returned '0': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/abhishek/new_course/build/course_ros2_basics -- -j16 -l16
+[122.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_ros2_basics': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/abhishek/new_course/build/course_ros2_basics
+[122.540s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_ros2_basics)
+[122.540s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics' for CMake module files
+[122.542s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_ros2_basics' returned '0': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/abhishek/new_course/build/course_ros2_basics
+[122.543s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics' for CMake config files
+[122.544s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_ros2_basics', 'cmake_prefix_path')
+[122.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/hook/cmake_prefix_path.ps1'
+[122.547s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/hook/cmake_prefix_path.dsv'
+[122.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/hook/cmake_prefix_path.sh'
+[122.551s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/lib'
+[122.552s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/bin'
+[122.552s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/lib/pkgconfig/course_ros2_basics.pc'
+[122.553s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/lib/python3.10/site-packages'
+[122.554s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/bin'
+[122.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.ps1'
+[122.557s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.dsv'
+[122.558s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.sh'
+[122.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.bash'
+[122.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.zsh'
+[122.561s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_ros2_basics/share/colcon-core/packages/course_ros2_basics)
+[122.562s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_ros2_basics)
+[122.563s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics' for CMake module files
+[122.564s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics' for CMake config files
+[122.565s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_ros2_basics', 'cmake_prefix_path')
+[122.566s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/hook/cmake_prefix_path.ps1'
+[122.567s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/hook/cmake_prefix_path.dsv'
+[122.568s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/hook/cmake_prefix_path.sh'
+[122.569s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/lib'
+[122.569s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/bin'
+[122.569s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/lib/pkgconfig/course_ros2_basics.pc'
+[122.570s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/lib/python3.10/site-packages'
+[122.571s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_ros2_basics/bin'
+[122.572s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.ps1'
+[122.574s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.dsv'
+[122.575s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.sh'
+[122.575s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.bash'
+[122.576s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.zsh'
+[122.577s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_ros2_basics/share/colcon-core/packages/course_ros2_basics)
+[122.579s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[122.583s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[122.584s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[122.585s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[122.638s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[122.639s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[122.639s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[122.756s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[122.759s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.ps1'
+[122.763s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhishek/new_course/install/_local_setup_util_ps1.py'
+[122.767s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.ps1'
+[122.772s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.sh'
+[122.773s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhishek/new_course/install/_local_setup_util_sh.py'
+[122.775s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.sh'
+[122.780s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.bash'
+[122.782s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.bash'
+[122.786s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.zsh'
+[122.789s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.zsh'

@@ -1,0 +1,123 @@
+[0.159s] Invoking command in '/home/abhishek/new_course/build/course_ros2_basics': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/abhishek/new_course/src/course_ros2_basics -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_ros2_basics
+[0.608s] -- The C compiler identification is GNU 9.5.0
+[1.012s] -- The CXX compiler identification is GNU 9.5.0
+[1.121s] -- Detecting C compiler ABI info
+[1.502s] -- Detecting C compiler ABI info - done
+[1.545s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[1.547s] -- Detecting C compile features
+[1.549s] -- Detecting C compile features - done
+[1.570s] -- Detecting CXX compiler ABI info
+[1.890s] -- Detecting CXX compiler ABI info - done
+[1.924s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[1.925s] -- Detecting CXX compile features
+[1.927s] -- Detecting CXX compile features - done
+[1.944s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.871s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.581s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[3.953s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.983s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.053s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.134s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.252s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.622s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.650s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.152s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[5.285s] -- Found FastRTPS: /opt/ros/humble/include  
+[5.540s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.616s] -- Looking for pthread.h
+[6.028s] -- Looking for pthread.h - found
+[6.033s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.434s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[6.441s] -- Found Threads: TRUE  
+[6.717s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[6.949s] -- Found course_interfaces: 0.0.1 (/home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake)
+[7.739s] -- Configuring done
+[8.010s] -- Generating done
+[8.124s] -- Build files have been written to: /home/abhishek/new_course/build/course_ros2_basics
+[8.166s] Invoked command in '/home/abhishek/new_course/build/course_ros2_basics' returned '0': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/abhishek/new_course/src/course_ros2_basics -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_ros2_basics
+[8.173s] Invoking command in '/home/abhishek/new_course/build/course_ros2_basics': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/abhishek/new_course/build/course_ros2_basics -- -j16 -l16
+[8.381s] [  4%] [32mBuilding CXX object CMakeFiles/01_simple_node.dir/src/01_simple_node.cpp.o[0m
+[8.396s] [ 12%] [32mBuilding CXX object CMakeFiles/02_publisher_node.dir/src/02_publisher_node.cpp.o[0m
+[8.397s] [ 12%] [32mBuilding CXX object CMakeFiles/04_service_server.dir/src/04_service_server.cpp.o[0m
+[8.397s] [ 16%] [32mBuilding CXX object CMakeFiles/05_service_client.dir/src/05_service_client.cpp.o[0m
+[8.397s] [ 20%] [32mBuilding CXX object CMakeFiles/09_custom_msg_pub.dir/src/09_custom_msg_pub.cpp.o[0m
+[8.402s] [ 25%] [32mBuilding CXX object CMakeFiles/06_action_server.dir/src/06_action_server.cpp.o[0m
+[8.405s] [ 29%] [32mBuilding CXX object CMakeFiles/07_action_client.dir/src/07_action_client.cpp.o[0m
+[8.415s] [ 33%] [32mBuilding CXX object CMakeFiles/08_params_node.dir/src/08_params_node.cpp.o[0m
+[8.449s] [ 37%] [32mBuilding CXX object CMakeFiles/03_subscriber_node.dir/src/03_subscriber_node.cpp.o[0m
+[33.973s] [ 41%] [32m[1mLinking CXX executable 01_simple_node[0m
+[34.191s] [ 45%] [32m[1mLinking CXX executable 08_params_node[0m
+[34.865s] [ 45%] Built target 01_simple_node
+[34.991s] [ 45%] Built target 08_params_node
+[35.328s] [ 50%] [32m[1mLinking CXX executable 04_service_server[0m
+[36.329s] [ 50%] Built target 04_service_server
+[36.849s] [ 54%] [32m[1mLinking CXX executable 05_service_client[0m
+[37.721s] [ 58%] [32m[1mLinking CXX executable 07_action_client[0m
+[37.779s] [ 58%] Built target 05_service_client
+[38.459s] [ 62%] [32m[1mLinking CXX executable 06_action_server[0m
+[38.725s] [ 62%] Built target 07_action_client
+[39.265s] [ 62%] Built target 06_action_server
+[40.254s] [ 66%] [32m[1mLinking CXX executable 09_custom_msg_pub[0m
+[41.023s] [ 70%] [32m[1mLinking CXX executable 02_publisher_node[0m
+[41.514s] [ 70%] Built target 09_custom_msg_pub
+[42.179s] [ 70%] Built target 02_publisher_node
+[53.305s] [ 75%] [32m[1mLinking CXX executable 03_subscriber_node[0m
+[54.543s] [ 75%] Built target 03_subscriber_node
+[54.612s] [ 79%] [32mBuilding CXX object CMakeFiles/12_qos_listener.dir/src/12_qos_listener.cpp.o[0m
+[54.619s] [ 83%] [32mBuilding CXX object CMakeFiles/10_custom_msg_sub.dir/src/10_custom_msg_sub.cpp.o[0m
+[54.620s] [ 87%] [32mBuilding CXX object CMakeFiles/11_qos_talker.dir/src/11_qos_talker.cpp.o[0m
+[69.832s] [ 91%] [32m[1mLinking CXX executable 11_qos_talker[0m
+[70.643s] [ 91%] Built target 11_qos_talker
+[81.346s] [ 95%] [32m[1mLinking CXX executable 12_qos_listener[0m
+[82.146s] [100%] [32m[1mLinking CXX executable 10_custom_msg_sub[0m
+[82.457s] [100%] Built target 12_qos_listener
+[82.937s] [100%] Built target 10_custom_msg_sub
+[82.986s] Invoked command in '/home/abhishek/new_course/build/course_ros2_basics' returned '0': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/abhishek/new_course/build/course_ros2_basics -- -j16 -l16
+[82.990s] Invoking command in '/home/abhishek/new_course/build/course_ros2_basics': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/abhishek/new_course/build/course_ros2_basics
+[83.013s] -- Install configuration: ""
+[83.013s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/01_simple_node
+[83.014s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/01_simple_node" to ""
+[83.014s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/02_publisher_node
+[83.016s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/02_publisher_node" to ""
+[83.016s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/03_subscriber_node
+[83.022s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/03_subscriber_node" to ""
+[83.023s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/04_service_server
+[83.024s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/04_service_server" to ""
+[83.024s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/05_service_client
+[83.025s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/05_service_client" to ""
+[83.025s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/06_action_server
+[83.027s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/06_action_server" to ""
+[83.028s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/07_action_client
+[83.029s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/07_action_client" to ""
+[83.030s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/08_params_node
+[83.030s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/08_params_node" to ""
+[83.030s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/09_custom_msg_pub
+[83.032s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/09_custom_msg_pub" to ""
+[83.032s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/10_custom_msg_sub
+[83.039s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/10_custom_msg_sub" to ""
+[83.039s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/11_qos_talker
+[83.041s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/11_qos_talker" to ""
+[83.041s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/12_qos_listener
+[83.049s] -- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/12_qos_listener" to ""
+[83.049s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch
+[83.049s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/basics_demo.launch.py
+[83.050s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/__pycache__
+[83.051s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/__pycache__/basics_demo.launch.cpython-310.pyc
+[83.051s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/config
+[83.051s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/config/robot_params.yaml
+[83.052s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/package_run_dependencies/course_ros2_basics
+[83.052s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/parent_prefix_path/course_ros2_basics
+[83.053s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/ament_prefix_path.sh
+[83.053s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/ament_prefix_path.dsv
+[83.054s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/path.sh
+[83.054s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/path.dsv
+[83.054s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.bash
+[83.055s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.sh
+[83.055s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.zsh
+[83.056s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.dsv
+[83.056s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.dsv
+[83.057s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/packages/course_ros2_basics
+[83.058s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/cmake/course_ros2_basicsConfig.cmake
+[83.058s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/cmake/course_ros2_basicsConfig-version.cmake
+[83.059s] -- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.xml
+[83.065s] Invoked command in '/home/abhishek/new_course/build/course_ros2_basics' returned '0': AMENT_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble LD_LIBRARY_PATH=/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib PYTHONPATH=/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/abhishek/new_course/build/course_ros2_basics

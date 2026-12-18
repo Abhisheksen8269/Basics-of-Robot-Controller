@@ -1,0 +1,788 @@
+[0.000000] (-) TimerEvent: {}
+[0.000864] (course_advanced_nodes) JobQueued: {'identifier': 'course_advanced_nodes', 'dependencies': OrderedDict()}
+[0.001000] (course_interfaces) JobQueued: {'identifier': 'course_interfaces', 'dependencies': OrderedDict()}
+[0.001062] (course_tf2_and_urdf) JobQueued: {'identifier': 'course_tf2_and_urdf', 'dependencies': OrderedDict()}
+[0.001120] (my_robot_controller) JobQueued: {'identifier': 'my_robot_controller', 'dependencies': OrderedDict()}
+[0.001348] (course_ros2_basics) JobQueued: {'identifier': 'course_ros2_basics', 'dependencies': OrderedDict([('course_interfaces', '/home/abhishek/new_course/install/course_interfaces')])}
+[0.001419] (course_interfaces) JobStarted: {'identifier': 'course_interfaces'}
+[0.020725] (course_advanced_nodes) JobStarted: {'identifier': 'course_advanced_nodes'}
+[0.033342] (course_tf2_and_urdf) JobStarted: {'identifier': 'course_tf2_and_urdf'}
+[0.049586] (my_robot_controller) JobStarted: {'identifier': 'my_robot_controller'}
+[0.063917] (course_interfaces) JobProgress: {'identifier': 'course_interfaces', 'progress': 'cmake'}
+[0.068679] (course_interfaces) JobProgress: {'identifier': 'course_interfaces', 'progress': 'build'}
+[0.069036] (course_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abhishek/new_course/build/course_interfaces', '--', '-j16', '-l16'], 'cwd': '/home/abhishek/new_course/build/course_interfaces', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_interfaces'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[0.081140] (course_advanced_nodes) JobProgress: {'identifier': 'course_advanced_nodes', 'progress': 'cmake'}
+[0.083846] (course_advanced_nodes) JobProgress: {'identifier': 'course_advanced_nodes', 'progress': 'build'}
+[0.084942] (course_advanced_nodes) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abhishek/new_course/build/course_advanced_nodes', '--', '-j16', '-l16'], 'cwd': '/home/abhishek/new_course/build/course_advanced_nodes', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_advanced_nodes'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[0.092796] (course_tf2_and_urdf) JobProgress: {'identifier': 'course_tf2_and_urdf', 'progress': 'cmake'}
+[0.097580] (course_tf2_and_urdf) JobProgress: {'identifier': 'course_tf2_and_urdf', 'progress': 'build'}
+[0.098170] (-) TimerEvent: {}
+[0.101155] (course_tf2_and_urdf) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abhishek/new_course/build/course_tf2_and_urdf', '--', '-j16', '-l16'], 'cwd': '/home/abhishek/new_course/build/course_tf2_and_urdf', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_tf2_and_urdf'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[0.124459] (my_robot_controller) JobProgress: {'identifier': 'my_robot_controller', 'progress': 'cmake'}
+[0.127986] (my_robot_controller) JobProgress: {'identifier': 'my_robot_controller', 'progress': 'build'}
+[0.131550] (my_robot_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abhishek/new_course/build/my_robot_controller', '--', '-j16', '-l16'], 'cwd': '/home/abhishek/new_course/build/my_robot_controller', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/my_robot_controller'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[0.198482] (-) TimerEvent: {}
+[0.250687] (course_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.298834] (-) TimerEvent: {}
+[0.400845] (-) TimerEvent: {}
+[0.411584] (course_advanced_nodes) StdoutLine: {'line': b'[ 18%] Built target obstacle_avoider_node\n'}
+[0.414421] (course_advanced_nodes) StdoutLine: {'line': b'[ 36%] Built target motor_driver_node\n'}
+[0.415191] (my_robot_controller) StdoutLine: {'line': b'[ 33%] Built target ros2_node\n'}
+[0.415604] (course_advanced_nodes) StdoutLine: {'line': b'[ 54%] Built target fake_lidar_node\n'}
+[0.416113] (my_robot_controller) StdoutLine: {'line': b'[ 66%] Built target listener\n'}
+[0.420292] (course_advanced_nodes) StdoutLine: {'line': b'[ 81%] Built target course_components\n'}
+[0.421180] (my_robot_controller) StdoutLine: {'line': b'[100%] Built target talker\n'}
+[0.424338] (course_advanced_nodes) StdoutLine: {'line': b'[100%] Built target lifecycle_sensor_node\n'}
+[0.426949] (course_tf2_and_urdf) StdoutLine: {'line': b'[ 66%] Built target static_tf_broadcaster\n'}
+[0.428083] (course_tf2_and_urdf) StdoutLine: {'line': b'[ 66%] Built target dynamic_tf_broadcaster\n'}
+[0.432929] (course_tf2_and_urdf) StdoutLine: {'line': b'[100%] Built target tf_listener\n'}
+[0.462220] (my_robot_controller) CommandEnded: {'returncode': 0}
+[0.469352] (my_robot_controller) JobProgress: {'identifier': 'my_robot_controller', 'progress': 'install'}
+[0.501053] (-) TimerEvent: {}
+[0.502609] (my_robot_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abhishek/new_course/build/my_robot_controller'], 'cwd': '/home/abhishek/new_course/build/my_robot_controller', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/my_robot_controller'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[0.508760] (course_advanced_nodes) CommandEnded: {'returncode': 0}
+[0.511412] (course_advanced_nodes) JobProgress: {'identifier': 'course_advanced_nodes', 'progress': 'install'}
+[0.512181] (course_advanced_nodes) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abhishek/new_course/build/course_advanced_nodes'], 'cwd': '/home/abhishek/new_course/build/course_advanced_nodes', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_advanced_nodes'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[0.515674] (course_tf2_and_urdf) CommandEnded: {'returncode': 0}
+[0.518523] (course_tf2_and_urdf) JobProgress: {'identifier': 'course_tf2_and_urdf', 'progress': 'install'}
+[0.520761] (course_tf2_and_urdf) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abhishek/new_course/build/course_tf2_and_urdf'], 'cwd': '/home/abhishek/new_course/build/course_tf2_and_urdf', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_tf2_and_urdf'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[0.528922] (my_robot_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.530914] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/ros2_node\n'}
+[0.534333] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/talker\n'}
+[0.537775] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/listener\n'}
+[0.538606] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/package_run_dependencies/my_robot_controller\n'}
+[0.539221] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/parent_prefix_path/my_robot_controller\n'}
+[0.539937] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.sh\n'}
+[0.540277] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.dsv\n'}
+[0.540587] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/path.sh\n'}
+[0.541064] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/path.dsv\n'}
+[0.541460] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.bash\n'}
+[0.542630] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.sh\n'}
+[0.547312] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.zsh\n'}
+[0.547585] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.dsv\n'}
+[0.547819] (my_robot_controller) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/package.dsv\n'}
+[0.548002] (course_advanced_nodes) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.548458] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/fake_lidar_node\n'}
+[0.548655] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/obstacle_avoider_node\n'}
+[0.548998] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/packages/my_robot_controller\n'}
+[0.549360] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig.cmake\n'}
+[0.550394] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig-version.cmake\n'}
+[0.551271] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/package.xml\n'}
+[0.551433] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/motor_driver_node\n'}
+[0.555735] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.557480] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/lib/libcourse_components.so\n'}
+[0.560908] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/static_tf_broadcaster\n'}
+[0.561967] (my_robot_controller) CommandEnded: {'returncode': 0}
+[0.565121] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/lifecycle_sensor_node\n'}
+[0.566028] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/dynamic_tf_broadcaster\n'}
+[0.566587] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch\n'}
+[0.566864] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__\n'}
+[0.567141] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__/multi_node_robot.launch.cpython-310.pyc\n'}
+[0.567661] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__/composable_demo.launch.cpython-310.pyc\n'}
+[0.569040] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/multi_node_robot.launch.py\n'}
+[0.569444] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/composable_demo.launch.py\n'}
+[0.569692] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/tf_listener\n'}
+[0.570726] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/package_run_dependencies/course_advanced_nodes\n'}
+[0.571431] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf\n'}
+[0.572772] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf/wheel_macro.xacro\n'}
+[0.573331] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf/03_sim_robot.urdf.xacro\n'}
+[0.574061] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf/02_modular_robot.urdf.xacro\n'}
+[0.575334] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/urdf/01_simple_robot.urdf\n'}
+[0.576701] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch\n'}
+[0.577813] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/__pycache__\n'}
+[0.578442] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/__pycache__/view_urdf.launch.cpython-310.pyc\n'}
+[0.578856] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/__pycache__/view_xacro.launch.cpython-310.pyc\n'}
+[0.579709] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/sim_robot.launch.py\n'}
+[0.580219] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/view_xacro.launch.py\n'}
+[0.580930] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/launch/view_urdf.launch.py\n'}
+[0.581325] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/worlds\n'}
+[0.581894] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/parent_prefix_path/course_advanced_nodes\n'}
+[0.582266] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/ament_prefix_path.sh\n'}
+[0.583350] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/ament_prefix_path.dsv\n'}
+[0.583932] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/path.sh\n'}
+[0.584634] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/path.dsv\n'}
+[0.585207] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.bash\n'}
+[0.585397] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.sh\n'}
+[0.585549] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.zsh\n'}
+[0.585750] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/worlds/classroom.sdf\n'}
+[0.586356] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/rviz\n'}
+[0.586709] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/rviz/course_bot.rviz\n'}
+[0.586916] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.dsv\n'}
+[0.587272] (course_advanced_nodes) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.dsv\n'}
+[0.589945] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/gui\n'}
+[0.590098] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/gui/course_bot_gui.config\n'}
+[0.590225] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/packages/course_advanced_nodes\n'}
+[0.590351] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/rclcpp_components/course_advanced_nodes\n'}
+[0.590482] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/cmake/course_advanced_nodesConfig.cmake\n'}
+[0.590607] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/cmake/course_advanced_nodesConfig-version.cmake\n'}
+[0.590765] (course_advanced_nodes) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.xml\n'}
+[0.590933] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/lib/course_tf2_and_urdf/odom_to_tf.py\n'}
+[0.591288] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/ament_index/resource_index/package_run_dependencies/course_tf2_and_urdf\n'}
+[0.591422] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/ament_index/resource_index/parent_prefix_path/course_tf2_and_urdf\n'}
+[0.591623] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/ament_prefix_path.sh\n'}
+[0.591788] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/ament_prefix_path.dsv\n'}
+[0.593888] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/path.sh\n'}
+[0.594331] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/environment/path.dsv\n'}
+[0.597744] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.bash\n'}
+[0.599189] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.sh\n'}
+[0.610096] (-) TimerEvent: {}
+[0.612771] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.zsh\n'}
+[0.615064] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/local_setup.dsv\n'}
+[0.615991] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.dsv\n'}
+[0.616392] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/ament_index/resource_index/packages/course_tf2_and_urdf\n'}
+[0.617389] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/cmake/course_tf2_and_urdfConfig.cmake\n'}
+[0.620182] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/cmake/course_tf2_and_urdfConfig-version.cmake\n'}
+[0.621448] (course_tf2_and_urdf) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.xml\n'}
+[0.692008] (my_robot_controller) JobEnded: {'identifier': 'my_robot_controller', 'rc': 0}
+[0.698591] (course_advanced_nodes) CommandEnded: {'returncode': 0}
+[0.710283] (-) TimerEvent: {}
+[0.764147] (course_advanced_nodes) JobEnded: {'identifier': 'course_advanced_nodes', 'rc': 0}
+[0.767438] (course_tf2_and_urdf) CommandEnded: {'returncode': 0}
+[0.811149] (-) TimerEvent: {}
+[0.821984] (course_tf2_and_urdf) JobEnded: {'identifier': 'course_tf2_and_urdf', 'rc': 0}
+[0.889146] (course_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.895608] (course_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.910896] (course_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.911380] (-) TimerEvent: {}
+[1.011845] (-) TimerEvent: {}
+[1.058156] (course_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.111997] (-) TimerEvent: {}
+[1.212585] (-) TimerEvent: {}
+[1.313407] (-) TimerEvent: {}
+[1.414698] (-) TimerEvent: {}
+[1.515435] (-) TimerEvent: {}
+[1.616690] (-) TimerEvent: {}
+[1.717847] (-) TimerEvent: {}
+[1.818602] (-) TimerEvent: {}
+[1.919423] (-) TimerEvent: {}
+[2.020348] (-) TimerEvent: {}
+[2.122187] (-) TimerEvent: {}
+[2.210322] (course_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.222449] (-) TimerEvent: {}
+[2.323044] (-) TimerEvent: {}
+[2.423668] (-) TimerEvent: {}
+[2.524438] (-) TimerEvent: {}
+[2.625151] (-) TimerEvent: {}
+[2.726088] (-) TimerEvent: {}
+[2.732956] (course_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.826364] (-) TimerEvent: {}
+[2.926910] (-) TimerEvent: {}
+[3.027494] (-) TimerEvent: {}
+[3.128092] (-) TimerEvent: {}
+[3.228791] (-) TimerEvent: {}
+[3.329657] (-) TimerEvent: {}
+[3.430244] (-) TimerEvent: {}
+[3.510355] (course_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.530417] (-) TimerEvent: {}
+[3.578081] (course_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.630763] (-) TimerEvent: {}
+[3.644509] (course_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.644888] (course_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.645031] (course_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.730909] (-) TimerEvent: {}
+[3.831486] (-) TimerEvent: {}
+[3.893008] (course_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.931849] (-) TimerEvent: {}
+[4.029095] (course_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[4.031896] (-) TimerEvent: {}
+[4.076407] (course_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/abhishek/new_course/build/course_interfaces\n'}
+[4.132115] (-) TimerEvent: {}
+[4.146241] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_generator_c\x1b[0m\n'}
+[4.183494] (course_interfaces) StdoutLine: {'line': b'[ 10%] Built target course_interfaces__rosidl_generator_c\n'}
+[4.184459] (course_interfaces) StdoutLine: {'line': b'[ 12%] Built target course_interfaces__rs\n'}
+[4.197478] (course_interfaces) StdoutLine: {'line': b'[ 14%] Built target course_interfaces__cpp\n'}
+[4.224702] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_c\x1b[0m\n'}
+[4.225600] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[4.232378] (-) TimerEvent: {}
+[4.236110] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[4.237586] (course_interfaces) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_copy_course_interfaces\n'}
+[4.250685] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[4.256400] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_cpp\x1b[0m\n'}
+[4.256968] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[4.273611] (course_interfaces) StdoutLine: {'line': b'[ 25%] Built target course_interfaces__rosidl_typesupport_c\n'}
+[4.275043] (course_interfaces) StdoutLine: {'line': b'[ 35%] Built target course_interfaces__rosidl_typesupport_introspection_c\n'}
+[4.295966] (course_interfaces) StdoutLine: {'line': b'[ 45%] Built target course_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[4.316971] (course_interfaces) StdoutLine: {'line': b'[ 56%] Built target course_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[4.318956] (course_interfaces) StdoutLine: {'line': b'[ 66%] Built target course_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[4.323696] (course_interfaces) StdoutLine: {'line': b'[ 77%] Built target course_interfaces__rosidl_typesupport_cpp\n'}
+[4.332553] (-) TimerEvent: {}
+[4.397017] (course_interfaces) StdoutLine: {'line': b'[ 77%] Built target course_interfaces\n'}
+[4.432766] (-) TimerEvent: {}
+[4.470994] (course_interfaces) StdoutLine: {'line': b'[ 79%] Built target course_interfaces__py\n'}
+[4.515371] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_generator_py\x1b[0m\n'}
+[4.532953] (-) TimerEvent: {}
+[4.561385] (course_interfaces) StdoutLine: {'line': b'[ 87%] Built target course_interfaces__rosidl_generator_py\n'}
+[4.598555] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[4.599330] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[4.599708] (course_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target course_interfaces__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[4.633204] (-) TimerEvent: {}
+[4.643568] (course_interfaces) StdoutLine: {'line': b'[ 91%] Built target course_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[4.648013] (course_interfaces) StdoutLine: {'line': b'[ 95%] Built target course_interfaces__rosidl_typesupport_c__pyext\n'}
+[4.652696] (course_interfaces) StdoutLine: {'line': b'[100%] Built target course_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[4.733429] (-) TimerEvent: {}
+[4.834134] (-) TimerEvent: {}
+[4.936871] (-) TimerEvent: {}
+[5.037820] (-) TimerEvent: {}
+[5.141714] (-) TimerEvent: {}
+[5.246027] (-) TimerEvent: {}
+[5.347187] (-) TimerEvent: {}
+[5.447976] (-) TimerEvent: {}
+[5.548692] (-) TimerEvent: {}
+[5.649424] (course_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[5.649886] (-) TimerEvent: {}
+[5.651163] (course_interfaces) StdoutLine: {'line': b'writing course_interfaces.egg-info/PKG-INFO\n'}
+[5.651751] (course_interfaces) StdoutLine: {'line': b'writing dependency_links to course_interfaces.egg-info/dependency_links.txt\n'}
+[5.652194] (course_interfaces) StdoutLine: {'line': b'writing top-level names to course_interfaces.egg-info/top_level.txt\n'}
+[5.665112] (course_interfaces) StdoutLine: {'line': b"reading manifest file 'course_interfaces.egg-info/SOURCES.txt'\n"}
+[5.667122] (course_interfaces) StdoutLine: {'line': b"writing manifest file 'course_interfaces.egg-info/SOURCES.txt'\n"}
+[5.750302] (-) TimerEvent: {}
+[5.800179] (course_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_course_interfaces_egg\n'}
+[5.850585] (-) TimerEvent: {}
+[5.854462] (course_interfaces) CommandEnded: {'returncode': 0}
+[5.858473] (course_interfaces) JobProgress: {'identifier': 'course_interfaces', 'progress': 'install'}
+[5.860804] (course_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abhishek/new_course/build/course_interfaces'], 'cwd': '/home/abhishek/new_course/build/course_interfaces', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_interfaces'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[5.897488] (course_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.898854] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/ament_index/resource_index/rosidl_interfaces/course_interfaces\n'}
+[5.899569] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces\n'}
+[5.899989] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg\n'}
+[5.900380] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail\n'}
+[5.900633] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__struct.h\n'}
+[5.900930] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__functions.c\n'}
+[5.901176] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__functions.h\n'}
+[5.901418] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__type_support.h\n'}
+[5.901665] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/robot_status.h\n'}
+[5.902167] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[5.902694] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action\n'}
+[5.903305] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/move_distance.h\n'}
+[5.903800] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail\n'}
+[5.904566] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__functions.h\n'}
+[5.905046] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__type_support.h\n'}
+[5.905381] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__struct.h\n'}
+[5.905704] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__functions.c\n'}
+[5.906448] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv\n'}
+[5.907434] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/set_speed.h\n'}
+[5.908135] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail\n'}
+[5.908360] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__functions.h\n'}
+[5.908545] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__type_support.h\n'}
+[5.909341] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__functions.c\n'}
+[5.909809] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__struct.h\n'}
+[5.911390] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/library_path.sh\n'}
+[5.912925] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/library_path.dsv\n'}
+[5.913548] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_generator_c.so\n'}
+[5.913793] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces\n'}
+[5.914253] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg\n'}
+[5.915085] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[5.915555] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail\n'}
+[5.915879] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h\n'}
+[5.916120] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action\n'}
+[5.916529] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail\n'}
+[5.916978] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__rosidl_typesupport_fastrtps_c.h\n'}
+[5.917262] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv\n'}
+[5.917546] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail\n'}
+[5.917807] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__rosidl_typesupport_fastrtps_c.h\n'}
+[5.917974] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[5.918129] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces\n'}
+[5.918282] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg\n'}
+[5.918473] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail\n'}
+[5.918619] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__type_support.c\n'}
+[5.918799] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_c.h\n'}
+[5.918932] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[5.919261] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action\n'}
+[5.919403] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail\n'}
+[5.919550] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__rosidl_typesupport_introspection_c.h\n'}
+[5.919958] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__type_support.c\n'}
+[5.920119] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv\n'}
+[5.920250] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail\n'}
+[5.920384] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__rosidl_typesupport_introspection_c.h\n'}
+[5.920518] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__type_support.c\n'}
+[5.920680] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[5.920968] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_typesupport_c.so\n'}
+[5.921096] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces\n'}
+[5.921228] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg\n'}
+[5.921363] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail\n'}
+[5.921515] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__struct.hpp\n'}
+[5.921701] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__traits.hpp\n'}
+[5.921889] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__type_support.hpp\n'}
+[5.922048] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__builder.hpp\n'}
+[5.922203] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/robot_status.hpp\n'}
+[5.922988] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[5.923194] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action\n'}
+[5.923369] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/move_distance.hpp\n'}
+[5.923533] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail\n'}
+[5.923784] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__builder.hpp\n'}
+[5.924218] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__type_support.hpp\n'}
+[5.924485] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__traits.hpp\n'}
+[5.925003] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__struct.hpp\n'}
+[5.925915] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv\n'}
+[5.927029] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail\n'}
+[5.927425] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__struct.hpp\n'}
+[5.927745] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__type_support.hpp\n'}
+[5.928088] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__traits.hpp\n'}
+[5.928382] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__builder.hpp\n'}
+[5.928727] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/set_speed.hpp\n'}
+[5.929081] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces\n'}
+[5.929387] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg\n'}
+[5.929686] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail\n'}
+[5.929975] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.930225] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/dds_fastrtps\n'}
+[5.930469] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[5.930724] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action\n'}
+[5.930979] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail\n'}
+[5.931287] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.931766] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/dds_fastrtps\n'}
+[5.932206] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv\n'}
+[5.932598] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail\n'}
+[5.932952] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.933278] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/dds_fastrtps\n'}
+[5.933721] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[5.934065] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces\n'}
+[5.934338] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg\n'}
+[5.934591] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail\n'}
+[5.934985] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.935281] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/msg/detail/robot_status__type_support.cpp\n'}
+[5.935570] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action\n'}
+[5.936878] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail\n'}
+[5.937283] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.937629] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/action/detail/move_distance__type_support.cpp\n'}
+[5.938083] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv\n'}
+[5.938407] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail\n'}
+[5.938723] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__type_support.cpp\n'}
+[5.939206] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/include/course_interfaces/course_interfaces/srv/detail/set_speed__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.940134] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[5.940810] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_typesupport_cpp.so\n'}
+[5.941175] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/pythonpath.sh\n'}
+[5.941479] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/pythonpath.dsv\n'}
+[5.941840] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces-0.0.1-py3.10.egg-info\n'}
+[5.942225] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces-0.0.1-py3.10.egg-info/top_level.txt\n'}
+[5.942560] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces-0.0.1-py3.10.egg-info/PKG-INFO\n'}
+[5.942941] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces-0.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[5.943288] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces-0.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[5.943601] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces\n'}
+[5.944058] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/_course_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[5.944428] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/msg\n'}
+[5.944873] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/msg/__init__.py\n'}
+[5.945311] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/msg/_robot_status_s.c\n'}
+[5.945755] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/msg/_robot_status.py\n'}
+[5.946190] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/__init__.py\n'}
+[5.946753] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/_course_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[5.947184] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/course_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.947597] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/action\n'}
+[5.948099] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/action/__init__.py\n'}
+[5.948534] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/action/_move_distance.py\n'}
+[5.948962] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/action/_move_distance_s.c\n'}
+[5.949320] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/course_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.949670] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/srv\n'}
+[5.950006] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/srv/__init__.py\n'}
+[5.950353] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/srv/_set_speed_s.c\n'}
+[5.950723] (-) TimerEvent: {}
+[5.951190] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/srv/_set_speed.py\n'}
+[5.951634] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/libcourse_interfaces__rosidl_generator_py.so\n'}
+[5.952014] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/course_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[5.952324] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/_course_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[6.051003] (-) TimerEvent: {}
+[6.146073] (course_interfaces) StdoutLine: {'line': b"Listing '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces'...\n"}
+[6.147046] (course_interfaces) StdoutLine: {'line': b"Compiling '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/__init__.py'...\n"}
+[6.147562] (course_interfaces) StdoutLine: {'line': b"Listing '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/action'...\n"}
+[6.148060] (course_interfaces) StdoutLine: {'line': b"Listing '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/msg'...\n"}
+[6.148475] (course_interfaces) StdoutLine: {'line': b"Listing '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/srv'...\n"}
+[6.151096] (-) TimerEvent: {}
+[6.173461] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/course_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.175280] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/course_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.176933] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages/course_interfaces/course_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.179898] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/lib/libcourse_interfaces__rosidl_generator_py.so\n'}
+[6.180897] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/ament_index/resource_index/rust_packages/course_interfaces\n'}
+[6.181517] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust\n'}
+[6.182035] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/Cargo.toml\n'}
+[6.182449] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/build.rs\n'}
+[6.183401] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src\n'}
+[6.183908] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/msg\n'}
+[6.184227] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/msg/rmw.rs\n'}
+[6.184569] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/action\n'}
+[6.185059] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/action/rmw.rs\n'}
+[6.185625] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/msg.rs\n'}
+[6.185888] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/srv.rs\n'}
+[6.186122] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/srv\n'}
+[6.187007] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/srv/rmw.rs\n'}
+[6.187433] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/action.rs\n'}
+[6.188286] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/rust/src/lib.rs\n'}
+[6.189285] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/msg/RobotStatus.idl\n'}
+[6.189856] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/srv/SetSpeed.idl\n'}
+[6.190196] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/action/MoveDistance.idl\n'}
+[6.190629] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/msg/RobotStatus.msg\n'}
+[6.190885] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/srv/SetSpeed.srv\n'}
+[6.191088] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/srv/SetSpeed_Request.msg\n'}
+[6.191310] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/srv/SetSpeed_Response.msg\n'}
+[6.191605] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/action/MoveDistance.action\n'}
+[6.191978] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/ament_index/resource_index/package_run_dependencies/course_interfaces\n'}
+[6.192304] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/ament_index/resource_index/parent_prefix_path/course_interfaces\n'}
+[6.192556] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/ament_prefix_path.sh\n'}
+[6.193198] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/ament_prefix_path.dsv\n'}
+[6.193490] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/path.sh\n'}
+[6.194051] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/environment/path.dsv\n'}
+[6.194438] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/local_setup.bash\n'}
+[6.194828] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/local_setup.sh\n'}
+[6.195321] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/local_setup.zsh\n'}
+[6.195536] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/local_setup.dsv\n'}
+[6.195769] (course_interfaces) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.dsv\n'}
+[6.195988] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/ament_index/resource_index/packages/course_interfaces\n'}
+[6.196263] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_generator_cExport.cmake\n'}
+[6.196557] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[6.196885] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[6.197183] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[6.197824] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[6.198981] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[6.200136] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[6.200842] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[6.201430] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_generator_cppExport.cmake\n'}
+[6.201946] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[6.202582] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[6.204374] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[6.205165] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[6.205697] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[6.207271] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[6.207806] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_generator_pyExport.cmake\n'}
+[6.208154] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/export_course_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[6.208581] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[6.209070] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.209494] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[6.214852] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[6.216981] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[6.218500] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[6.219424] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[6.228694] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfacesConfig.cmake\n'}
+[6.234265] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/cmake/course_interfacesConfig-version.cmake\n'}
+[6.235067] (course_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_interfaces/share/course_interfaces/package.xml\n'}
+[6.235532] (course_interfaces) CommandEnded: {'returncode': 0}
+[6.251384] (-) TimerEvent: {}
+[6.324395] (course_interfaces) JobEnded: {'identifier': 'course_interfaces', 'rc': 0}
+[6.333338] (course_ros2_basics) JobStarted: {'identifier': 'course_ros2_basics'}
+[6.351611] (-) TimerEvent: {}
+[6.366181] (course_ros2_basics) JobProgress: {'identifier': 'course_ros2_basics', 'progress': 'cmake'}
+[6.368440] (course_ros2_basics) JobProgress: {'identifier': 'course_ros2_basics', 'progress': 'build'}
+[6.370414] (course_ros2_basics) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abhishek/new_course/build/course_ros2_basics', '--', '-j16', '-l16'], 'cwd': '/home/abhishek/new_course/build/course_ros2_basics', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_ros2_basics'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[6.451938] (-) TimerEvent: {}
+[6.554405] (-) TimerEvent: {}
+[6.643820] (course_ros2_basics) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/04_service_server.dir/src/04_service_server.cpp.o\x1b[0m\n'}
+[6.644593] (course_ros2_basics) StdoutLine: {'line': b'[ 12%] Built target 02_publisher_node\n'}
+[6.648490] (course_ros2_basics) StdoutLine: {'line': b'[ 20%] Built target 09_custom_msg_pub\n'}
+[6.652216] (course_ros2_basics) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/01_simple_node.dir/src/01_simple_node.cpp.o\x1b[0m\n'}
+[6.655109] (-) TimerEvent: {}
+[6.656670] (course_ros2_basics) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/06_action_server.dir/src/06_action_server.cpp.o\x1b[0m\n'}
+[6.660887] (course_ros2_basics) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/07_action_client.dir/src/07_action_client.cpp.o\x1b[0m\n'}
+[6.666033] (course_ros2_basics) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/11_qos_talker.dir/src/11_qos_talker.cpp.o\x1b[0m\n'}
+[6.679548] (course_ros2_basics) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/05_service_client.dir/src/05_service_client.cpp.o\x1b[0m\n'}
+[6.685670] (course_ros2_basics) StdoutLine: {'line': b'[ 50%] Built target 12_qos_listener\n'}
+[6.688482] (course_ros2_basics) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/08_params_node.dir/src/08_params_node.cpp.o\x1b[0m\n'}
+[6.688927] (course_ros2_basics) StdoutLine: {'line': b'[ 66%] Built target 10_custom_msg_sub\n'}
+[6.689203] (course_ros2_basics) StdoutLine: {'line': b'[ 70%] Built target 03_subscriber_node\n'}
+[6.758807] (-) TimerEvent: {}
+[6.862811] (-) TimerEvent: {}
+[6.963723] (-) TimerEvent: {}
+[7.064558] (-) TimerEvent: {}
+[7.166480] (-) TimerEvent: {}
+[7.267488] (-) TimerEvent: {}
+[7.370959] (-) TimerEvent: {}
+[7.471808] (-) TimerEvent: {}
+[7.572536] (-) TimerEvent: {}
+[7.673302] (-) TimerEvent: {}
+[7.774219] (-) TimerEvent: {}
+[7.875505] (-) TimerEvent: {}
+[7.977869] (-) TimerEvent: {}
+[8.078915] (-) TimerEvent: {}
+[8.179991] (-) TimerEvent: {}
+[8.283819] (-) TimerEvent: {}
+[8.384702] (-) TimerEvent: {}
+[8.486041] (-) TimerEvent: {}
+[8.586969] (-) TimerEvent: {}
+[8.687962] (-) TimerEvent: {}
+[8.789201] (-) TimerEvent: {}
+[8.890587] (-) TimerEvent: {}
+[8.991688] (-) TimerEvent: {}
+[9.092880] (-) TimerEvent: {}
+[9.194277] (-) TimerEvent: {}
+[9.296897] (-) TimerEvent: {}
+[9.400847] (-) TimerEvent: {}
+[9.502008] (-) TimerEvent: {}
+[9.604955] (-) TimerEvent: {}
+[9.710215] (-) TimerEvent: {}
+[9.811913] (-) TimerEvent: {}
+[9.912862] (-) TimerEvent: {}
+[10.014049] (-) TimerEvent: {}
+[10.115909] (-) TimerEvent: {}
+[10.218359] (-) TimerEvent: {}
+[10.321992] (-) TimerEvent: {}
+[10.423051] (-) TimerEvent: {}
+[10.525857] (-) TimerEvent: {}
+[10.627398] (-) TimerEvent: {}
+[10.728760] (-) TimerEvent: {}
+[10.829475] (-) TimerEvent: {}
+[10.930633] (-) TimerEvent: {}
+[11.031689] (-) TimerEvent: {}
+[11.133193] (-) TimerEvent: {}
+[11.235554] (-) TimerEvent: {}
+[11.336845] (-) TimerEvent: {}
+[11.438893] (-) TimerEvent: {}
+[11.540096] (-) TimerEvent: {}
+[11.641484] (-) TimerEvent: {}
+[11.743621] (-) TimerEvent: {}
+[11.844703] (-) TimerEvent: {}
+[11.945820] (-) TimerEvent: {}
+[12.046879] (-) TimerEvent: {}
+[12.148132] (-) TimerEvent: {}
+[12.249242] (-) TimerEvent: {}
+[12.350506] (-) TimerEvent: {}
+[12.452607] (-) TimerEvent: {}
+[12.554426] (-) TimerEvent: {}
+[12.655378] (-) TimerEvent: {}
+[12.756489] (-) TimerEvent: {}
+[12.858867] (-) TimerEvent: {}
+[12.959948] (-) TimerEvent: {}
+[13.061117] (-) TimerEvent: {}
+[13.166338] (-) TimerEvent: {}
+[13.267477] (-) TimerEvent: {}
+[13.369488] (-) TimerEvent: {}
+[13.470532] (-) TimerEvent: {}
+[13.571955] (-) TimerEvent: {}
+[13.673417] (-) TimerEvent: {}
+[13.775093] (-) TimerEvent: {}
+[13.875918] (-) TimerEvent: {}
+[13.976619] (-) TimerEvent: {}
+[14.077447] (-) TimerEvent: {}
+[14.178540] (-) TimerEvent: {}
+[14.279451] (-) TimerEvent: {}
+[14.380353] (-) TimerEvent: {}
+[14.481825] (-) TimerEvent: {}
+[14.583080] (-) TimerEvent: {}
+[14.687042] (-) TimerEvent: {}
+[14.789610] (-) TimerEvent: {}
+[14.891037] (-) TimerEvent: {}
+[14.991972] (-) TimerEvent: {}
+[15.093321] (-) TimerEvent: {}
+[15.194246] (-) TimerEvent: {}
+[15.295000] (-) TimerEvent: {}
+[15.396057] (-) TimerEvent: {}
+[15.496850] (-) TimerEvent: {}
+[15.597812] (-) TimerEvent: {}
+[15.698787] (-) TimerEvent: {}
+[15.799681] (-) TimerEvent: {}
+[15.900741] (-) TimerEvent: {}
+[16.003120] (-) TimerEvent: {}
+[16.107991] (-) TimerEvent: {}
+[16.209150] (-) TimerEvent: {}
+[16.311876] (-) TimerEvent: {}
+[16.412838] (-) TimerEvent: {}
+[16.513745] (-) TimerEvent: {}
+[16.614885] (-) TimerEvent: {}
+[16.715919] (-) TimerEvent: {}
+[16.820048] (-) TimerEvent: {}
+[16.921253] (-) TimerEvent: {}
+[17.022072] (-) TimerEvent: {}
+[17.122978] (-) TimerEvent: {}
+[17.223976] (-) TimerEvent: {}
+[17.325080] (-) TimerEvent: {}
+[17.426346] (-) TimerEvent: {}
+[17.527810] (-) TimerEvent: {}
+[17.629873] (-) TimerEvent: {}
+[17.731251] (-) TimerEvent: {}
+[17.832234] (-) TimerEvent: {}
+[17.934977] (-) TimerEvent: {}
+[18.036546] (-) TimerEvent: {}
+[18.140385] (-) TimerEvent: {}
+[18.241322] (-) TimerEvent: {}
+[18.342282] (-) TimerEvent: {}
+[18.443541] (-) TimerEvent: {}
+[18.544748] (-) TimerEvent: {}
+[18.645751] (-) TimerEvent: {}
+[18.746814] (-) TimerEvent: {}
+[18.847931] (-) TimerEvent: {}
+[18.949150] (-) TimerEvent: {}
+[19.050476] (-) TimerEvent: {}
+[19.151720] (-) TimerEvent: {}
+[19.253004] (-) TimerEvent: {}
+[19.354033] (-) TimerEvent: {}
+[19.455256] (-) TimerEvent: {}
+[19.557023] (-) TimerEvent: {}
+[19.658122] (-) TimerEvent: {}
+[19.759339] (-) TimerEvent: {}
+[19.860911] (-) TimerEvent: {}
+[19.962028] (-) TimerEvent: {}
+[20.062830] (-) TimerEvent: {}
+[20.163702] (-) TimerEvent: {}
+[20.265128] (-) TimerEvent: {}
+[20.366135] (-) TimerEvent: {}
+[20.467380] (-) TimerEvent: {}
+[20.568266] (-) TimerEvent: {}
+[20.669395] (-) TimerEvent: {}
+[20.770623] (-) TimerEvent: {}
+[20.871470] (-) TimerEvent: {}
+[20.972157] (-) TimerEvent: {}
+[21.073093] (-) TimerEvent: {}
+[21.174303] (-) TimerEvent: {}
+[21.275955] (-) TimerEvent: {}
+[21.377305] (-) TimerEvent: {}
+[21.478853] (-) TimerEvent: {}
+[21.579881] (-) TimerEvent: {}
+[21.681119] (-) TimerEvent: {}
+[21.782360] (-) TimerEvent: {}
+[21.883883] (-) TimerEvent: {}
+[21.985247] (-) TimerEvent: {}
+[22.086140] (-) TimerEvent: {}
+[22.186995] (-) TimerEvent: {}
+[22.289251] (-) TimerEvent: {}
+[22.390597] (-) TimerEvent: {}
+[22.491597] (-) TimerEvent: {}
+[22.592530] (-) TimerEvent: {}
+[22.693597] (-) TimerEvent: {}
+[22.794968] (-) TimerEvent: {}
+[22.896617] (-) TimerEvent: {}
+[22.997796] (-) TimerEvent: {}
+[23.101150] (-) TimerEvent: {}
+[23.203881] (-) TimerEvent: {}
+[23.305396] (-) TimerEvent: {}
+[23.407579] (-) TimerEvent: {}
+[23.508759] (-) TimerEvent: {}
+[23.609875] (-) TimerEvent: {}
+[23.710935] (-) TimerEvent: {}
+[23.812929] (-) TimerEvent: {}
+[23.914434] (-) TimerEvent: {}
+[24.015988] (-) TimerEvent: {}
+[24.117600] (-) TimerEvent: {}
+[24.220946] (-) TimerEvent: {}
+[24.322542] (-) TimerEvent: {}
+[24.420577] (course_ros2_basics) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable 01_simple_node\x1b[0m\n'}
+[24.428750] (-) TimerEvent: {}
+[24.530283] (-) TimerEvent: {}
+[24.631494] (-) TimerEvent: {}
+[24.732817] (-) TimerEvent: {}
+[24.835736] (-) TimerEvent: {}
+[24.940139] (-) TimerEvent: {}
+[25.042023] (-) TimerEvent: {}
+[25.144870] (-) TimerEvent: {}
+[25.246763] (-) TimerEvent: {}
+[25.348398] (-) TimerEvent: {}
+[25.449920] (-) TimerEvent: {}
+[25.468834] (course_ros2_basics) StdoutLine: {'line': b'[ 75%] Built target 01_simple_node\n'}
+[25.550178] (-) TimerEvent: {}
+[25.651543] (-) TimerEvent: {}
+[25.704279] (course_ros2_basics) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX executable 08_params_node\x1b[0m\n'}
+[25.751807] (-) TimerEvent: {}
+[25.853430] (-) TimerEvent: {}
+[25.954850] (-) TimerEvent: {}
+[26.056298] (-) TimerEvent: {}
+[26.158102] (-) TimerEvent: {}
+[26.259156] (-) TimerEvent: {}
+[26.360319] (-) TimerEvent: {}
+[26.461624] (-) TimerEvent: {}
+[26.476590] (course_ros2_basics) StdoutLine: {'line': b'[ 79%] Built target 08_params_node\n'}
+[26.561998] (-) TimerEvent: {}
+[26.663793] (-) TimerEvent: {}
+[26.764624] (-) TimerEvent: {}
+[26.867894] (-) TimerEvent: {}
+[26.968827] (-) TimerEvent: {}
+[27.069898] (-) TimerEvent: {}
+[27.170789] (-) TimerEvent: {}
+[27.271681] (-) TimerEvent: {}
+[27.362899] (course_ros2_basics) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable 06_action_server\x1b[0m\n'}
+[27.372190] (-) TimerEvent: {}
+[27.473793] (-) TimerEvent: {}
+[27.574954] (-) TimerEvent: {}
+[27.676181] (-) TimerEvent: {}
+[27.780119] (-) TimerEvent: {}
+[27.884128] (-) TimerEvent: {}
+[27.986107] (-) TimerEvent: {}
+[28.087413] (-) TimerEvent: {}
+[28.188455] (-) TimerEvent: {}
+[28.289090] (-) TimerEvent: {}
+[28.389756] (-) TimerEvent: {}
+[28.415320] (course_ros2_basics) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable 04_service_server\x1b[0m\n'}
+[28.432355] (course_ros2_basics) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking CXX executable 05_service_client\x1b[0m\n'}
+[28.477680] (course_ros2_basics) StdoutLine: {'line': b'[ 91%] Built target 06_action_server\n'}
+[28.490002] (-) TimerEvent: {}
+[28.590925] (-) TimerEvent: {}
+[28.692267] (-) TimerEvent: {}
+[28.793449] (-) TimerEvent: {}
+[28.896109] (-) TimerEvent: {}
+[28.997549] (-) TimerEvent: {}
+[29.005586] (course_ros2_basics) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable 07_action_client\x1b[0m\n'}
+[29.097817] (-) TimerEvent: {}
+[29.199259] (-) TimerEvent: {}
+[29.300738] (-) TimerEvent: {}
+[29.329100] (course_ros2_basics) StdoutLine: {'line': b'[ 95%] Built target 04_service_server\n'}
+[29.400990] (-) TimerEvent: {}
+[29.462752] (course_ros2_basics) StdoutLine: {'line': b'[ 95%] Built target 05_service_client\n'}
+[29.501221] (-) TimerEvent: {}
+[29.604724] (-) TimerEvent: {}
+[29.708794] (-) TimerEvent: {}
+[29.810777] (-) TimerEvent: {}
+[29.912157] (-) TimerEvent: {}
+[30.012966] (-) TimerEvent: {}
+[30.023034] (course_ros2_basics) StdoutLine: {'line': b'[ 95%] Built target 07_action_client\n'}
+[30.113361] (-) TimerEvent: {}
+[30.214868] (-) TimerEvent: {}
+[30.316036] (-) TimerEvent: {}
+[30.417351] (-) TimerEvent: {}
+[30.519901] (-) TimerEvent: {}
+[30.621467] (-) TimerEvent: {}
+[30.704335] (course_ros2_basics) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable 11_qos_talker\x1b[0m\n'}
+[30.721726] (-) TimerEvent: {}
+[30.822849] (-) TimerEvent: {}
+[30.924166] (-) TimerEvent: {}
+[31.025246] (-) TimerEvent: {}
+[31.127762] (-) TimerEvent: {}
+[31.229324] (-) TimerEvent: {}
+[31.330432] (-) TimerEvent: {}
+[31.431541] (-) TimerEvent: {}
+[31.532868] (-) TimerEvent: {}
+[31.635056] (-) TimerEvent: {}
+[31.737018] (-) TimerEvent: {}
+[31.833460] (course_ros2_basics) StdoutLine: {'line': b'[100%] Built target 11_qos_talker\n'}
+[31.837302] (-) TimerEvent: {}
+[31.905528] (course_ros2_basics) CommandEnded: {'returncode': 0}
+[31.911352] (course_ros2_basics) JobProgress: {'identifier': 'course_ros2_basics', 'progress': 'install'}
+[31.916342] (course_ros2_basics) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abhishek/new_course/build/course_ros2_basics'], 'cwd': '/home/abhishek/new_course/build/course_ros2_basics', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/build'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/abhishek/my_ws/src/ardupilot_gazebo/models:/home/abhishek/my_ws/src/ardupilot_gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'abhishek'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abhishek/new_course/install/course_interfaces/lib:/home/abhishek/ros2_ws/install/natnet_ros2_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('OLDPWD', '/home/abhishek'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/abhishek/.nvm/versions/node/v20.20.2/bin'), ('NVM_INC', '/home/abhishek/.nvm/versions/node/v20.20.2/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2349'), ('SYSTEMD_EXEC_PID', '2905'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3976'), ('NVM_DIR', '/home/abhishek/.nvm'), ('COLCON_PREFIX_PATH', '/home/abhishek/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/abhishek/ardupilot_gazebo/models:/home/abhishek/gazebo_models1:/home/abhishek/gazebo-realsense/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/abhishek/.local/bin:/home/abhishek/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2672,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2672'), ('INVOCATION_ID', '4dd6108d96bc434ab138cd206a0deaa2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:753fc589-a581-4ffd-8032-1f813e94957b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abhishek/new_course/build/course_ros2_basics'), ('TURTLEBOT3_MODEL', 'waffle'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/abhishek/gazebo-realsense/build:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abhishek/new_course/install/course_interfaces/local/lib/python3.10/dist-packages:/home/abhishek/ros2_ws/build/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam/lib/python3.10/site-packages:/home/abhishek/ros2_ws/install/cf2_flight/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abhishek/new_course/install/course_interfaces:/home/abhishek/ros2_ws/install/natnet_ros2_cpp:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble')]), 'shell': False}
+[31.937609] (-) TimerEvent: {}
+[31.944564] (course_ros2_basics) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[31.948628] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/01_simple_node\n'}
+[31.951916] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/01_simple_node" to ""\n'}
+[31.953264] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/02_publisher_node\n'}
+[31.955214] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/03_subscriber_node\n'}
+[31.957243] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/04_service_server\n'}
+[31.961817] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/04_service_server" to ""\n'}
+[31.963195] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/05_service_client\n'}
+[31.967442] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/05_service_client" to ""\n'}
+[31.970935] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/06_action_server\n'}
+[31.976772] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/06_action_server" to ""\n'}
+[31.978059] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/07_action_client\n'}
+[31.984033] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/07_action_client" to ""\n'}
+[31.985322] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/08_params_node\n'}
+[31.986924] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/08_params_node" to ""\n'}
+[31.987989] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/09_custom_msg_pub\n'}
+[31.989843] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/10_custom_msg_sub\n'}
+[31.991100] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/11_qos_talker\n'}
+[31.995211] (course_ros2_basics) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/11_qos_talker" to ""\n'}
+[31.996498] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/lib/course_ros2_basics/12_qos_listener\n'}
+[31.997231] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch\n'}
+[31.998474] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/basics_demo.launch.py\n'}
+[31.998968] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/__pycache__\n'}
+[31.999468] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/launch/__pycache__/basics_demo.launch.cpython-310.pyc\n'}
+[32.001512] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/config\n'}
+[32.002803] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/config/params.yaml\n'}
+[32.004132] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/package_run_dependencies/course_ros2_basics\n'}
+[32.005226] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/parent_prefix_path/course_ros2_basics\n'}
+[32.005748] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/ament_prefix_path.sh\n'}
+[32.006344] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/ament_prefix_path.dsv\n'}
+[32.006903] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/path.sh\n'}
+[32.007690] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/environment/path.dsv\n'}
+[32.008192] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.bash\n'}
+[32.008576] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.sh\n'}
+[32.009035] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.zsh\n'}
+[32.009483] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/local_setup.dsv\n'}
+[32.010300] (course_ros2_basics) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.dsv\n'}
+[32.010704] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/ament_index/resource_index/packages/course_ros2_basics\n'}
+[32.011040] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/cmake/course_ros2_basicsConfig.cmake\n'}
+[32.011343] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/cmake/course_ros2_basicsConfig-version.cmake\n'}
+[32.011654] (course_ros2_basics) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_ros2_basics/share/course_ros2_basics/package.xml\n'}
+[32.018562] (course_ros2_basics) CommandEnded: {'returncode': 0}
+[32.038107] (-) TimerEvent: {}
+[32.087410] (course_ros2_basics) JobEnded: {'identifier': 'course_ros2_basics', 'rc': 0}
+[32.091025] (-) EventReactorShutdown: {}

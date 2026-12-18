@@ -1,0 +1,12 @@
+setup.py
+course_interfaces/__init__.py
+course_interfaces.egg-info/PKG-INFO
+course_interfaces.egg-info/SOURCES.txt
+course_interfaces.egg-info/dependency_links.txt
+course_interfaces.egg-info/top_level.txt
+course_interfaces/action/__init__.py
+course_interfaces/action/_move_distance.py
+course_interfaces/msg/__init__.py
+course_interfaces/msg/_robot_status.py
+course_interfaces/srv/__init__.py
+course_interfaces/srv/_set_speed.py

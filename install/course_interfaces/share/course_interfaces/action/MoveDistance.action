@@ -1,0 +1,10 @@
+# Goal: how far the robot should move (meters)
+float64 target_distance
+---
+# Result: final outcome when finished or canceled
+float64 final_distance
+bool success
+---
+# Feedback: live progress updates while moving
+float64 current_distance
+

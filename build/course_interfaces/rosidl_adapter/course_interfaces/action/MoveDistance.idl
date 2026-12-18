@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from course_interfaces/action/MoveDistance.action
+// generated code does not contain a copyright notice
+
+
+module course_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal: how far the robot should move (meters)")
+    struct MoveDistance_Goal {
+      double target_distance;
+    };
+    @verbatim (language="comment", text=
+      "Result: final outcome when finished or canceled")
+    struct MoveDistance_Result {
+      double final_distance;
+
+      boolean success;
+    };
+    @verbatim (language="comment", text=
+      "Feedback: live progress updates while moving")
+    struct MoveDistance_Feedback {
+      double current_distance;
+    };
+  };
+};

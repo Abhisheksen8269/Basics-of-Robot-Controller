@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from course_interfaces/srv/SetSpeed.srv
+// generated code does not contain a copyright notice
+
+
+module course_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request: ask the robot to set a target speed")
+    struct SetSpeed_Request {
+      double target_speed;
+    };
+    @verbatim (language="comment", text=
+      "Response: tell the caller if it worked")
+    struct SetSpeed_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

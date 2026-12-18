@@ -1,0 +1,30 @@
+[0.059s] Invoking command in '/home/abhishek/new_course/build/my_robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/my_robot_controller -- -j16 -l16
+[0.170s] [35m[1mConsolidate compiler generated dependencies of target ros2_node[0m
+[0.222s] [ 33%] Built target listener
+[0.232s] [ 50%] [32mBuilding CXX object CMakeFiles/ros2_node.dir/src/ros2_node.cpp.o[0m
+[0.236s] [ 83%] Built target talker
+[7.695s] [100%] [32m[1mLinking CXX executable ros2_node[0m
+[7.984s] [100%] Built target ros2_node
+[8.010s] Invoked command in '/home/abhishek/new_course/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/my_robot_controller -- -j16 -l16
+[8.015s] Invoking command in '/home/abhishek/new_course/build/my_robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/my_robot_controller
+[8.034s] -- Install configuration: ""
+[8.035s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/ros2_node
+[8.037s] -- Set runtime path of "/home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/ros2_node" to ""
+[8.038s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/talker
+[8.039s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/lib/my_robot_controller/listener
+[8.040s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/package_run_dependencies/my_robot_controller
+[8.040s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/parent_prefix_path/my_robot_controller
+[8.041s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.sh
+[8.041s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.dsv
+[8.041s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/path.sh
+[8.041s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/environment/path.dsv
+[8.042s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.bash
+[8.042s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.sh
+[8.042s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.zsh
+[8.042s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/local_setup.dsv
+[8.042s] -- Installing: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/package.dsv
+[8.043s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/ament_index/resource_index/packages/my_robot_controller
+[8.043s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig.cmake
+[8.043s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig-version.cmake
+[8.043s] -- Up-to-date: /home/abhishek/new_course/install/my_robot_controller/share/my_robot_controller/package.xml
+[8.048s] Invoked command in '/home/abhishek/new_course/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/my_robot_controller

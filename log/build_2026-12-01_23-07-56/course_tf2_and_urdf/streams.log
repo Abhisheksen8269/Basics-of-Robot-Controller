@@ -1,0 +1,40 @@
+[0.051s] Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_tf2_and_urdf -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_tf2_and_urdf
+[0.647s] -- The C compiler identification is GNU 9.5.0
+[1.127s] -- The CXX compiler identification is GNU 9.5.0
+[1.221s] -- Detecting C compiler ABI info
+[1.527s] -- Detecting C compiler ABI info - failed
+[1.527s] -- Check for working C compiler: /usr/lib/ccache/cc
+[1.834s] -- Check for working C compiler: /usr/lib/ccache/cc - broken
+[1.835s] CMake Error at /usr/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake:69 (message):
+[1.835s]   The C compiler
+[1.835s] 
+[1.835s]     "/usr/lib/ccache/cc"
+[1.835s] 
+[1.835s]   is not able to compile a simple test program.
+[1.835s] 
+[1.835s]   It fails with the following output:
+[1.836s] 
+[1.836s]     Change Dir: /home/abhishek/new_course/build/course_tf2_and_urdf/CMakeFiles/CMakeTmp
+[1.836s]     
+[1.836s]     Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_d145a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_d145a.dir/build.make CMakeFiles/cmTC_d145a.dir/build
+[1.836s]     gmake[1]: Entering directory '/home/abhishek/new_course/build/course_tf2_and_urdf/CMakeFiles/CMakeTmp'
+[1.836s]     Building C object CMakeFiles/cmTC_d145a.dir/testCCompiler.c.o
+[1.837s]     /usr/lib/ccache/cc    -o CMakeFiles/cmTC_d145a.dir/testCCompiler.c.o -c /home/abhishek/new_course/build/course_tf2_and_urdf/CMakeFiles/CMakeTmp/testCCompiler.c
+[1.837s]     ccache: error: Failed to create temporary file for /home/abhishek/.ccache/tmp/tmp.cpp_stdout.0q3tOA: Read-only file system
+[1.837s]     gmake[1]: *** [CMakeFiles/cmTC_d145a.dir/build.make:78: CMakeFiles/cmTC_d145a.dir/testCCompiler.c.o] Error 1
+[1.837s]     gmake[1]: Leaving directory '/home/abhishek/new_course/build/course_tf2_and_urdf/CMakeFiles/CMakeTmp'
+[1.837s]     gmake: *** [Makefile:127: cmTC_d145a/fast] Error 2
+[1.838s]     
+[1.838s]     
+[1.838s] 
+[1.838s]   
+[1.839s] 
+[1.839s]   CMake will not be able to correctly generate this project.
+[1.839s] Call Stack (most recent call first):
+[1.839s]   CMakeLists.txt:2 (project)
+[1.840s] 
+[1.840s] 
+[1.840s] -- Configuring incomplete, errors occurred!
+[1.840s] See also "/home/abhishek/new_course/build/course_tf2_and_urdf/CMakeFiles/CMakeOutput.log".
+[1.841s] See also "/home/abhishek/new_course/build/course_tf2_and_urdf/CMakeFiles/CMakeError.log".
+[1.853s] Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_tf2_and_urdf -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_tf2_and_urdf

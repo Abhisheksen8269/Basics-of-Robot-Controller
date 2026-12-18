@@ -1,0 +1,8 @@
+source;share/course_ros2_basics/hook/cmake_prefix_path.ps1
+source;share/course_ros2_basics/hook/cmake_prefix_path.dsv
+source;share/course_ros2_basics/hook/cmake_prefix_path.sh
+source;share/course_ros2_basics/local_setup.bash
+source;share/course_ros2_basics/local_setup.dsv
+source;share/course_ros2_basics/local_setup.ps1
+source;share/course_ros2_basics/local_setup.sh
+source;share/course_ros2_basics/local_setup.zsh

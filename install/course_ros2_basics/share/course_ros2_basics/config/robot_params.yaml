@@ -1,0 +1,5 @@
+params_demo_node:
+  ros__parameters:
+    robot_name: "rover_alpha"
+    max_speed: 2.5
+

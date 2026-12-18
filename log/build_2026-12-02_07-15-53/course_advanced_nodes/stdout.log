@@ -1,0 +1,39 @@
+[35m[1mConsolidate compiler generated dependencies of target fake_lidar_node[0m
+[35m[1mConsolidate compiler generated dependencies of target lifecycle_sensor_node[0m
+[35m[1mConsolidate compiler generated dependencies of target course_components[0m
+[ 18%] Built target motor_driver_node
+[ 36%] Built target fake_lidar_node
+[ 54%] Built target obstacle_avoider_node
+[ 72%] Built target lifecycle_sensor_node
+[100%] Built target course_components
+-- Install configuration: ""
+-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/fake_lidar_node
+-- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/fake_lidar_node" to ""
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/obstacle_avoider_node
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/motor_driver_node
+-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/libcourse_components.so
+-- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/libcourse_components.so" to ""
+-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/lifecycle_sensor_node
+-- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/lifecycle_sensor_node" to ""
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__/multi_node_robot.launch.cpython-310.pyc
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__/composable_demo.launch.cpython-310.pyc
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/multi_node_robot.launch.py
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/composable_demo.launch.py
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/package_run_dependencies/course_advanced_nodes
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/parent_prefix_path/course_advanced_nodes
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/ament_prefix_path.sh
+-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/path.sh
+-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/path.dsv
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.bash
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.sh
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.zsh
+-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.dsv
+-- Installing: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.dsv
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/packages/course_advanced_nodes
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/rclcpp_components/course_advanced_nodes
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/cmake/course_advanced_nodesConfig.cmake
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/cmake/course_advanced_nodesConfig-version.cmake
+-- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.xml

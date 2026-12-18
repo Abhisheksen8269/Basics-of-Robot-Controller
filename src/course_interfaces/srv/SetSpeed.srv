@@ -1,0 +1,8 @@
+# Request: ask the robot to set a target speed
+float64 target_speed
+---
+# Response: tell the caller if it worked
+bool success
+string message
+
+

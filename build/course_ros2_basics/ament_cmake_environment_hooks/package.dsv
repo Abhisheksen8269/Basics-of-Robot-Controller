@@ -1,0 +1,4 @@
+source;share/course_ros2_basics/local_setup.bash
+source;share/course_ros2_basics/local_setup.dsv
+source;share/course_ros2_basics/local_setup.sh
+source;share/course_ros2_basics/local_setup.zsh

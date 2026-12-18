@@ -1,0 +1,53 @@
+[0.019s] Invoking command in '/home/abhishek/new_course/build/course_advanced_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_advanced_nodes -- -j16 -l16
+[0.096s] [  9%] [32mBuilding CXX object CMakeFiles/motor_driver_node.dir/src/motor_driver_node.cpp.o[0m
+[0.097s] [ 18%] [32mBuilding CXX object CMakeFiles/lifecycle_sensor_node.dir/src/lifecycle_sensor_node.cpp.o[0m
+[0.098s] [ 27%] [32mBuilding CXX object CMakeFiles/course_components.dir/src/processor_component.cpp.o[0m
+[0.107s] [ 36%] [32mBuilding CXX object CMakeFiles/obstacle_avoider_node.dir/src/obstacle_avoider_node.cpp.o[0m
+[0.107s] [ 45%] [32mBuilding CXX object CMakeFiles/course_components.dir/src/sensor_component.cpp.o[0m
+[0.107s] [ 54%] [32mBuilding CXX object CMakeFiles/fake_lidar_node.dir/src/fake_lidar_node.cpp.o[0m
+[0.222s] [ 63%] [32m[1mLinking CXX executable fake_lidar_node[0m
+[0.229s] [ 72%] [32m[1mLinking CXX executable lifecycle_sensor_node[0m
+[0.742s] [ 90%] [32m[1mLinking CXX executable motor_driver_node[0m
+[0.743s] [ 90%] [32m[1mLinking CXX shared library libcourse_components.so[0m
+[0.753s] [100%] [32m[1mLinking CXX executable obstacle_avoider_node[0m
+[1.176s] [100%] Built target fake_lidar_node
+[1.196s] [100%] Built target lifecycle_sensor_node
+[1.884s] [100%] Built target obstacle_avoider_node
+[1.922s] [100%] Built target motor_driver_node
+[1.970s] [100%] Built target course_components
+[1.985s] Invoked command in '/home/abhishek/new_course/build/course_advanced_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_advanced_nodes -- -j16 -l16
+[1.987s] Invoking command in '/home/abhishek/new_course/build/course_advanced_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_advanced_nodes
+[1.998s] -- Install configuration: ""
+[1.999s] -- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/fake_lidar_node
+[2.003s] -- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/fake_lidar_node" to ""
+[2.004s] -- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/obstacle_avoider_node
+[2.011s] -- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/obstacle_avoider_node" to ""
+[2.011s] -- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/motor_driver_node
+[2.019s] -- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/motor_driver_node" to ""
+[2.020s] -- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/libcourse_components.so
+[2.030s] -- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/libcourse_components.so" to ""
+[2.030s] -- Installing: /home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/lifecycle_sensor_node
+[2.032s] -- Set runtime path of "/home/abhishek/new_course/install/course_advanced_nodes/lib/course_advanced_nodes/lifecycle_sensor_node" to ""
+[2.032s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__/multi_node_robot.launch.cpython-310.pyc
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/__pycache__/composable_demo.launch.cpython-310.pyc
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/multi_node_robot.launch.py
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/launch/composable_demo.launch.py
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/package_run_dependencies/course_advanced_nodes
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/parent_prefix_path/course_advanced_nodes
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/ament_prefix_path.sh
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/ament_prefix_path.dsv
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/path.sh
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/environment/path.dsv
+[2.033s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.bash
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.sh
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.zsh
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/local_setup.dsv
+[2.034s] -- Installing: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.dsv
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/packages/course_advanced_nodes
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/ament_index/resource_index/rclcpp_components/course_advanced_nodes
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/cmake/course_advanced_nodesConfig.cmake
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/cmake/course_advanced_nodesConfig-version.cmake
+[2.034s] -- Up-to-date: /home/abhishek/new_course/install/course_advanced_nodes/share/course_advanced_nodes/package.xml
+[2.037s] Invoked command in '/home/abhishek/new_course/build/course_advanced_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_advanced_nodes

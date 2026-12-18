@@ -87,5 +87,7 @@ int main(int argc, char** argv) {
     node->sendGoal(distance);
 
     rclcpp::spin(node);
+    rclcpp::shutdown();
     return 0;
 }
+

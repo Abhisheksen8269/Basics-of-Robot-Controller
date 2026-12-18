@@ -23,6 +23,8 @@
 #include "course_interfaces/srv/set_speed.hpp"
 #include "rclcpp/rclcpp.hpp"
 
+
+
 // Nickname so we can write `SetSpeed` instead of `course_interfaces::srv::SetSpeed`
 using SetSpeed = course_interfaces::srv::SetSpeed;
 
@@ -60,6 +62,7 @@ public:
         RCLCPP_INFO(this->get_logger(), "Service '/set_speed' is ready for requests!");
     }
 };
+
 
 int main(int argc, char** argv) {
     rclcpp::init(argc, argv);

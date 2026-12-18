@@ -50,6 +50,7 @@ public:
         this->declare_parameter<std::string>("reliability", "best_effort");
         this->declare_parameter<bool>("transient_local", false);
 
+        
         std::string rel = this->get_parameter("reliability").as_string();
         bool transient = this->get_parameter("transient_local").as_bool();
 
@@ -88,3 +89,5 @@ int main(int argc, char** argv) {
     rclcpp::shutdown();
     return 0;
 }
+
+

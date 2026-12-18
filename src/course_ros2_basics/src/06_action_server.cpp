@@ -40,6 +40,7 @@ class MoveActionServer : public rclcpp::Node {
 private:
     rclcpp_action::Server<MoveDistance>::SharedPtr action_server_;
 
+    
     // Background driving loop (runs in its own thread)
     void executeMove(const std::shared_ptr<GoalHandleMove> goal_handle) {
         const std::shared_ptr<const MoveDistance::Goal> goal = goal_handle->get_goal();
@@ -104,6 +105,7 @@ public:
                 }).detach();
             }
         );
+        //std::thread(&MoveActionServer::executeMove, this, goal_handle);
 
         RCLCPP_INFO(this->get_logger(), "Action '/move_distance' is ready!");
     }

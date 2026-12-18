@@ -17,6 +17,8 @@
 //        you hold the receipt until `spin_until_future_complete(...)` says it's ready.
 // ==============================================================
 
+
+
 #include <chrono>
 #include <cstdlib>  // For std::atof (string -> double)
 #include "rclcpp/rclcpp.hpp"
@@ -66,8 +68,10 @@ public:
 int main(int argc, char** argv) {
     rclcpp::init(argc, argv);
 
+
     // If user typed a speed (e.g. 3.2), use it; otherwise default to 2.5
     double speed = 2.5;
+    
     if (argc > 1) {
         speed = std::atof(argv[1]);
     }

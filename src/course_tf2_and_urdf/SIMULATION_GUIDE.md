@@ -23,6 +23,22 @@ In another terminal, source ROS and the workspace, then run:
 
 Use the teleop keys shown in that terminal. Press `k` to stop. Keep the Gazebo window active while driving.
 
+## Autonomous obstacle avoidance navigation (Gazebo + RViz)
+
+Run everything in one command (starts Gazebo, RViz, spawns `course_bot`, and launches the local obstacle-avoidance navigator toward `(3.5, 0.0)`):
+
+```bash
+ros2 launch course_tf2_and_urdf navigate_demo.launch.py
+```
+
+Or start the navigator manually in a second terminal while `sim_robot.launch.py` is running:
+
+```bash
+ros2 run course_tf2_and_urdf obstacle_avoid_nav_node --ros-args -p use_sim_time:=true -p goal_x:=3.5 -p goal_y:=0.0
+```
+
+In RViz, you can also click **2D Goal Pose** on the top toolbar and drag anywhere on the grid to send a new goal live!
+
 ## What the demo shows
 
 - `urdf/03_sim_robot.urdf.xacro`: links, inertias, visuals, collisions, fixed/continuous joints, a differential-drive system, and a low-load CPU 2D LiDAR.

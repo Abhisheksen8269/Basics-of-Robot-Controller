@@ -9,6 +9,8 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
+find_package(sensor_msgs REQUIRED)
+find_package(visualization_msgs REQUIRED)
 find_package(tf2 REQUIRED)
 find_package(tf2_ros REQUIRED)
 
@@ -21,6 +23,17 @@ endmacro()
 add_tf_node(static_tf_broadcaster src/static_tf_broadcaster.cpp)
 add_tf_node(dynamic_tf_broadcaster src/dynamic_tf_broadcaster.cpp)
 add_tf_node(tf_listener src/tf_listener.cpp)
+
+add_executable(obstacle_avoid_nav_node src/obstacle_avoid_nav_node.cpp)
+ament_target_dependencies(obstacle_avoid_nav_node
+  rclcpp
+  geometry_msgs
+  nav_msgs
+  sensor_msgs
+  visualization_msgs
+  tf2
+)
+install(TARGETS obstacle_avoid_nav_node DESTINATION lib/${PROJECT_NAME})
 
 install(DIRECTORY
   urdf

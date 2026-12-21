@@ -38,6 +38,18 @@ Visualization Manager:
       Enabled: true
       Topic: /model/course_bot/odometry
       Keep: 100
+    - Class: rviz_default_plugins/Path
+      Name: DrivenPath
+      Enabled: true
+      Topic:
+        Value: /robot_path
+      Color: 25; 230; 90
+      Line Style: Lines
+    - Class: rviz_default_plugins/Marker
+      Name: GoalMarker
+      Enabled: true
+      Topic:
+        Value: /goal_marker
   Enabled: true
   Global Options:
     Fixed Frame: odom
@@ -48,11 +60,14 @@ Visualization Manager:
     - Class: rviz_default_plugins/Interact
     - Class: rviz_default_plugins/MoveCamera
     - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Value: /goal_pose
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 3
+      Distance: 4.5
       Target Frame: <Fixed Frame>
-      Pitch: 0.65
-      Yaw: 0.8
+      Pitch: 0.75
+      Yaw: 0.65
       Value: Orbit (rviz)

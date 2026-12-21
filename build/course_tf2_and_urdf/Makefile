@@ -236,6 +236,19 @@ tf_listener/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tf_listener.dir/build.make CMakeFiles/tf_listener.dir/build
 .PHONY : tf_listener/fast
 
+#=============================================================================
+# Target rules for targets named obstacle_avoid_nav_node
+
+# Build rule for target.
+obstacle_avoid_nav_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 obstacle_avoid_nav_node
+.PHONY : obstacle_avoid_nav_node
+
+# fast build rule for target.
+obstacle_avoid_nav_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/obstacle_avoid_nav_node.dir/build.make CMakeFiles/obstacle_avoid_nav_node.dir/build
+.PHONY : obstacle_avoid_nav_node/fast
+
 src/dynamic_tf_broadcaster.o: src/dynamic_tf_broadcaster.cpp.o
 .PHONY : src/dynamic_tf_broadcaster.o
 
@@ -259,6 +272,30 @@ src/dynamic_tf_broadcaster.s: src/dynamic_tf_broadcaster.cpp.s
 src/dynamic_tf_broadcaster.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/dynamic_tf_broadcaster.dir/build.make CMakeFiles/dynamic_tf_broadcaster.dir/src/dynamic_tf_broadcaster.cpp.s
 .PHONY : src/dynamic_tf_broadcaster.cpp.s
+
+src/obstacle_avoid_nav_node.o: src/obstacle_avoid_nav_node.cpp.o
+.PHONY : src/obstacle_avoid_nav_node.o
+
+# target to build an object file
+src/obstacle_avoid_nav_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/obstacle_avoid_nav_node.dir/build.make CMakeFiles/obstacle_avoid_nav_node.dir/src/obstacle_avoid_nav_node.cpp.o
+.PHONY : src/obstacle_avoid_nav_node.cpp.o
+
+src/obstacle_avoid_nav_node.i: src/obstacle_avoid_nav_node.cpp.i
+.PHONY : src/obstacle_avoid_nav_node.i
+
+# target to preprocess a source file
+src/obstacle_avoid_nav_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/obstacle_avoid_nav_node.dir/build.make CMakeFiles/obstacle_avoid_nav_node.dir/src/obstacle_avoid_nav_node.cpp.i
+.PHONY : src/obstacle_avoid_nav_node.cpp.i
+
+src/obstacle_avoid_nav_node.s: src/obstacle_avoid_nav_node.cpp.s
+.PHONY : src/obstacle_avoid_nav_node.s
+
+# target to generate assembly for a file
+src/obstacle_avoid_nav_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/obstacle_avoid_nav_node.dir/build.make CMakeFiles/obstacle_avoid_nav_node.dir/src/obstacle_avoid_nav_node.cpp.s
+.PHONY : src/obstacle_avoid_nav_node.cpp.s
 
 src/static_tf_broadcaster.o: src/static_tf_broadcaster.cpp.o
 .PHONY : src/static_tf_broadcaster.o
@@ -324,11 +361,15 @@ help:
 	@echo "... course_tf2_and_urdf_uninstall"
 	@echo "... uninstall"
 	@echo "... dynamic_tf_broadcaster"
+	@echo "... obstacle_avoid_nav_node"
 	@echo "... static_tf_broadcaster"
 	@echo "... tf_listener"
 	@echo "... src/dynamic_tf_broadcaster.o"
 	@echo "... src/dynamic_tf_broadcaster.i"
 	@echo "... src/dynamic_tf_broadcaster.s"
+	@echo "... src/obstacle_avoid_nav_node.o"
+	@echo "... src/obstacle_avoid_nav_node.i"
+	@echo "... src/obstacle_avoid_nav_node.s"
 	@echo "... src/static_tf_broadcaster.o"
 	@echo "... src/static_tf_broadcaster.i"
 	@echo "... src/static_tf_broadcaster.s"

@@ -1,0 +1,205 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-f0dd7ed2eb600445a563.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "course_opencv_perception",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "01_image_io_colorspaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-01_image_io_colorspaces-d2ea37f881379bc71bd0.json",
+					"name" : "01_image_io_colorspaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "02_filtering_and_edges::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-02_filtering_and_edges-46f6c7518b8cdd7e0f6a.json",
+					"name" : "02_filtering_and_edges",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "03_contours_and_blobs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-03_contours_and_blobs-48de8b0f7983ff02f29c.json",
+					"name" : "03_contours_and_blobs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "04_cv_bridge_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-04_cv_bridge_node-af2e0fe2509b27dff6f5.json",
+					"name" : "04_cv_bridge_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "04b_synthetic_camera_pub::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-04b_synthetic_camera_pub-9970624bdc971c7367f7.json",
+					"name" : "04b_synthetic_camera_pub",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "05_camera_calibration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-05_camera_calibration-5d4b149069a5683756c7.json",
+					"name" : "05_camera_calibration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "06_stereo_vision::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-06_stereo_vision-66eca04d6af53fe22ef1.json",
+					"name" : "06_stereo_vision",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "07_rgbd_pointcloud_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-07_rgbd_pointcloud_node-e09f1667f56be50da69b.json",
+					"name" : "07_rgbd_pointcloud_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "08_color_shape_detection::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-08_color_shape_detection-54fb28236ead8269481b.json",
+					"name" : "08_color_shape_detection",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "09_features_orb_sift::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-09_features_orb_sift-553759abdbd8fdc1bd19.json",
+					"name" : "09_features_orb_sift",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "10_optical_flow::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-10_optical_flow-7b891821fa1dbe291271.json",
+					"name" : "10_optical_flow",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "11_yolo_onnx_dnn::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-11_yolo_onnx_dnn-a309d8d360c6a53df9e3.json",
+					"name" : "11_yolo_onnx_dnn",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "12_depth_pose_estimation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-12_depth_pose_estimation-224f177adfd4ed235b61.json",
+					"name" : "12_depth_pose_estimation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "13_multi_camera_fusion_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-13_multi_camera_fusion_node-9c80ae0accbf6f7a8a70.json",
+					"name" : "13_multi_camera_fusion_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "course_opencv_perception_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-course_opencv_perception_uninstall-78b2f51856055d8584a8.json",
+					"name" : "course_opencv_perception_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "live_robot_perception_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-live_robot_perception_node-c04a2a1eaf6f47fa8e7e.json",
+					"name" : "live_robot_perception_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-b9a74dbdf79ee25a9489.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/abhishek/new_course/build/course_opencv_perception",
+		"source" : "/home/abhishek/new_course/src/course_opencv_perception"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

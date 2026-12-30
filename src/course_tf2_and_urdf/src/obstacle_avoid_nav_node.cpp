@@ -129,6 +129,7 @@ private:
         }
     }
 
+    
     void onScan(const sensor_msgs::msg::LaserScan::SharedPtr scan) {
         double front = scan->range_max;
         double left = scan->range_max;
@@ -335,3 +336,4 @@ int main(int argc, char** argv) {
     rclcpp::shutdown();
     return 0;
 }
+

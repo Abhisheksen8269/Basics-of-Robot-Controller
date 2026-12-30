@@ -1,0 +1,33 @@
+[0.105s] Invoking command in '/home/abhishek/new_course/build/course_opencv_perception': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_opencv_perception -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_opencv_perception
+[1.002s] -- The C compiler identification is GNU 9.5.0
+[1.716s] -- The CXX compiler identification is GNU 9.5.0
+[1.840s] -- Detecting C compiler ABI info
+[3.119s] -- Detecting C compiler ABI info - done
+[3.182s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.185s] -- Detecting C compile features
+[3.190s] -- Detecting C compile features - done
+[3.248s] -- Detecting CXX compiler ABI info
+[4.819s] -- Detecting CXX compiler ABI info - done
+[4.896s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.908s] -- Detecting CXX compile features
+[4.919s] -- Detecting CXX compile features - done
+[5.039s] CMake Error at CMakeLists.txt:8 (find_package):
+[5.040s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[5.042s]   has asked CMake to find a package configuration file provided by
+[5.043s]   "ament_cmake", but CMake did not find one.
+[5.044s] 
+[5.044s]   Could not find a package configuration file provided by "ament_cmake" with
+[5.045s]   any of the following names:
+[5.046s] 
+[5.047s]     ament_cmakeConfig.cmake
+[5.047s]     ament_cmake-config.cmake
+[5.048s] 
+[5.048s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[5.049s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[5.050s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[5.050s]   has been installed.
+[5.051s] 
+[5.052s] 
+[5.053s] -- Configuring incomplete, errors occurred!
+[5.053s] See also "/home/abhishek/new_course/build/course_opencv_perception/CMakeFiles/CMakeOutput.log".
+[5.069s] Invoked command in '/home/abhishek/new_course/build/course_opencv_perception' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/abhishek/new_course/src/course_opencv_perception -DCMAKE_INSTALL_PREFIX=/home/abhishek/new_course/install/course_opencv_perception

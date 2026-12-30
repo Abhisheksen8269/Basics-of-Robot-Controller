@@ -1,0 +1,104 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found OpenCV: /usr (found version "4.5.4") 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/abhishek/new_course/build/course_opencv_perception
+[ 17%] [32mBuilding CXX object CMakeFiles/11_yolo_onnx_dnn.dir/src/11_yolo_onnx_dnn.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/05_camera_calibration.dir/src/05_camera_calibration.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/09_features_orb_sift.dir/src/09_features_orb_sift.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/08_color_shape_detection.dir/src/08_color_shape_detection.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/01_image_io_colorspaces.dir/src/01_image_io_colorspaces.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/10_optical_flow.dir/src/10_optical_flow.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/04_cv_bridge_node.dir/src/04_cv_bridge_node.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/02_filtering_and_edges.dir/src/02_filtering_and_edges.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/12_depth_pose_estimation.dir/src/12_depth_pose_estimation.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/06_stereo_vision.dir/src/06_stereo_vision.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/03_contours_and_blobs.dir/src/03_contours_and_blobs.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/04b_synthetic_camera_pub.dir/src/04b_synthetic_camera_pub.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/13_multi_camera_fusion_node.dir/src/13_multi_camera_fusion_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/07_rgbd_pointcloud_node.dir/src/07_rgbd_pointcloud_node.cpp.o[0m
+[ 53%] [32m[1mLinking CXX executable 01_image_io_colorspaces[0m
+[ 57%] [32m[1mLinking CXX executable 06_stereo_vision[0m
+[ 60%] [32m[1mLinking CXX executable 08_color_shape_detection[0m
+[ 64%] [32m[1mLinking CXX executable 12_depth_pose_estimation[0m
+[ 67%] [32m[1mLinking CXX executable 11_yolo_onnx_dnn[0m
+[ 71%] [32m[1mLinking CXX executable 10_optical_flow[0m
+[ 75%] [32m[1mLinking CXX executable 03_contours_and_blobs[0m
+[ 78%] [32m[1mLinking CXX executable 02_filtering_and_edges[0m
+[ 82%] [32m[1mLinking CXX executable 05_camera_calibration[0m
+[ 85%] [32m[1mLinking CXX executable 09_features_orb_sift[0m
+[ 85%] Built target 08_color_shape_detection
+[ 85%] Built target 11_yolo_onnx_dnn
+[ 85%] Built target 10_optical_flow
+[ 85%] Built target 01_image_io_colorspaces
+[ 85%] Built target 12_depth_pose_estimation
+[ 85%] Built target 06_stereo_vision
+[ 85%] Built target 02_filtering_and_edges
+[ 85%] Built target 03_contours_and_blobs
+[ 85%] Built target 05_camera_calibration
+[ 85%] Built target 09_features_orb_sift
+[ 89%] [32m[1mLinking CXX executable 13_multi_camera_fusion_node[0m
+[ 89%] Built target 13_multi_camera_fusion_node
+[ 92%] [32m[1mLinking CXX executable 07_rgbd_pointcloud_node[0m
+[ 96%] [32m[1mLinking CXX executable 04b_synthetic_camera_pub[0m
+[ 96%] Built target 07_rgbd_pointcloud_node
+[ 96%] Built target 04b_synthetic_camera_pub
+[100%] [32m[1mLinking CXX executable 04_cv_bridge_node[0m
+[100%] Built target 04_cv_bridge_node
+-- Install configuration: ""
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/01_image_io_colorspaces
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/02_filtering_and_edges
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/03_contours_and_blobs
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/05_camera_calibration
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/06_stereo_vision
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/08_color_shape_detection
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/09_features_orb_sift
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/10_optical_flow
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/11_yolo_onnx_dnn
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/12_depth_pose_estimation
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04_cv_bridge_node
+-- Set runtime path of "/home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04_cv_bridge_node" to ""
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04b_synthetic_camera_pub
+-- Set runtime path of "/home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04b_synthetic_camera_pub" to ""
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/07_rgbd_pointcloud_node
+-- Set runtime path of "/home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/07_rgbd_pointcloud_node" to ""
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/13_multi_camera_fusion_node
+-- Set runtime path of "/home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/13_multi_camera_fusion_node" to ""
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/package_run_dependencies/course_opencv_perception
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/parent_prefix_path/course_opencv_perception
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/ament_prefix_path.sh
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/ament_prefix_path.dsv
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/path.sh
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/path.dsv
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.bash
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.sh
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.zsh
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.dsv
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.dsv
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/packages/course_opencv_perception
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/cmake/course_opencv_perceptionConfig.cmake
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/cmake/course_opencv_perceptionConfig-version.cmake
+-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.xml

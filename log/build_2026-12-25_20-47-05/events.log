@@ -1,0 +1,220 @@
+[0.000000] (-) TimerEvent: {}
+[0.000190] (-) JobUnselected: {'identifier': 'course_advanced_nodes'}
+[0.000263] (-) JobUnselected: {'identifier': 'course_interfaces'}
+[0.000287] (-) JobUnselected: {'identifier': 'course_ros2_basics'}
+[0.000309] (-) JobUnselected: {'identifier': 'course_tf2_and_urdf'}
+[0.000335] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.000405] (course_opencv_perception) JobQueued: {'identifier': 'course_opencv_perception', 'dependencies': OrderedDict()}
+[0.000431] (course_opencv_perception) JobStarted: {'identifier': 'course_opencv_perception'}
+[0.006088] (course_opencv_perception) JobProgress: {'identifier': 'course_opencv_perception', 'progress': 'cmake'}
+[0.006785] (course_opencv_perception) JobProgress: {'identifier': 'course_opencv_perception', 'progress': 'build'}
+[0.007453] (course_opencv_perception) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abhishek/new_course/build/course_opencv_perception', '--', '-j16', '-l16'], 'cwd': '/home/abhishek/new_course/build/course_opencv_perception', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/abhishek/Downloads/Antigravity IDE'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'en_IN:en'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'abhishek'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd","stepIndex":316,"toolCall":{"id":"call_14872413997666691483","name":"run_command","argumentsJson":"{\\"BypassSandbox\\":true,\\"CommandLine\\":\\"colcon build --packages-select course_opencv_perception\\",\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Rebuild course_opencv_perception package\\"}"}},"conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd","stepIndex":316,"rootConversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd","contentKind":"CONTENT_KIND_CONVERSATION"}'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/home/abhishek/Downloads/Antigravity IDE/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}'), ('GIT_EDITOR', 'false'), ('ANTIGRAVITY_VSCODE_HOST', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/abhishek/.gemini/bin/agy'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('CHROME_DESKTOP', 'antigravity-ide.desktop'), ('OLDPWD', '/home/abhishek/Downloads'), ('ANTIGRAVITY_AUTH_SUCCESS_APP', 'antigravity-ide'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-ff547b4c-1.10-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '2144'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('SYSTEMD_EXEC_PID', '2660'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('ANTIGRAVITY_AGENT', '1'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '64524'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('ROS_DISTRO', 'humble'), ('ANTIGRAVITY_ROOT_CONVERSATION_ID', '4e36cdfc-b082-4aa3-81f2-c07b268bb7cd'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:15311'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/abhishek/.gemini/antigravity'), ('WINDOWPATH', '2'), ('ANTIGRAVITY_LS_VERSION', 'cli-2.42.0'), ('PATH', '/home/abhishek/.gemini/antigravity/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2446,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2446'), ('INVOCATION_ID', '68a3685949634de9b9c1bf554fff5adf'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('USERPROFILE', '/home/abhishek'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('ANTIGRAVITY_CONVERSATION_ID', '4e36cdfc-b082-4aa3-81f2-c07b268bb7cd'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ANTIGRAVITY_PROJECT_ID', 'c7477676-5a73-4400-b540-dc37a2c78d61'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:38001'), ('TERMINATOR_UUID', 'urn:uuid:63d4a3be-3636-4ca5-9014-009ee23bf54e'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('ANTIGRAVITY_TRAJECTORY_ID', 'f09d89c4-1fb2-4f83-8fa7-247ecd9ab3ec'), ('PWD', '/home/abhishek/new_course/build/course_opencv_perception'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/abhishek/.config/Antigravity IDE/CachedData/9e3a5da5d6731effd57d47d88bbe5df14ac6ccdd'), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('AGY_ENABLE_HUB', '1'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('ANTIGRAVITY_CSRF_TOKEN', '03165ce3-b7fa-4169-8660-a16fe5519b83'), ('VSCODE_PID', '71789'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.059901] (course_opencv_perception) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099526] (-) TimerEvent: {}
+[0.174692] (course_opencv_perception) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.199649] (-) TimerEvent: {}
+[0.207351] (course_opencv_perception) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.209689] (course_opencv_perception) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.215847] (course_opencv_perception) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.225049] (course_opencv_perception) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.236367] (course_opencv_perception) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.260184] (course_opencv_perception) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.261551] (course_opencv_perception) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.299754] (-) TimerEvent: {}
+[0.388866] (course_opencv_perception) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.399928] (-) TimerEvent: {}
+[0.443679] (course_opencv_perception) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.468359] (course_opencv_perception) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[0.484399] (course_opencv_perception) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.491315] (course_opencv_perception) StdoutLine: {'line': b'-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)\n'}
+[0.500028] (-) TimerEvent: {}
+[0.510204] (course_opencv_perception) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.514211] (course_opencv_perception) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.600140] (-) TimerEvent: {}
+[0.661835] (course_opencv_perception) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.700249] (-) TimerEvent: {}
+[0.718173] (course_opencv_perception) StdoutLine: {'line': b'-- Generating done\n'}
+[0.735358] (course_opencv_perception) StdoutLine: {'line': b'-- Build files have been written to: /home/abhishek/new_course/build/course_opencv_perception\n'}
+[0.771574] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 12_depth_pose_estimation\x1b[0m\n'}
+[0.771778] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 02_filtering_and_edges\x1b[0m\n'}
+[0.771859] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 03_contours_and_blobs\x1b[0m\n'}
+[0.771931] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 06_stereo_vision\x1b[0m\n'}
+[0.771999] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 05_camera_calibration\x1b[0m\n'}
+[0.772066] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 01_image_io_colorspaces\x1b[0m\n'}
+[0.772131] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 10_optical_flow\x1b[0m\n'}
+[0.772206] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 09_features_orb_sift\x1b[0m\n'}
+[0.772328] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 08_color_shape_detection\x1b[0m\n'}
+[0.772429] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 07_rgbd_pointcloud_node\x1b[0m\n'}
+[0.774824] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 04b_synthetic_camera_pub\x1b[0m\n'}
+[0.774930] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 11_yolo_onnx_dnn\x1b[0m\n'}
+[0.780493] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 04_cv_bridge_node\x1b[0m\n'}
+[0.786471] (course_opencv_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target 13_multi_camera_fusion_node\x1b[0m\n'}
+[0.798707] (course_opencv_perception) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/09_features_orb_sift.dir/src/09_features_orb_sift.cpp.o\x1b[0m\n'}
+[0.799105] (course_opencv_perception) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/10_optical_flow.dir/src/10_optical_flow.cpp.o\x1b[0m\n'}
+[0.799232] (course_opencv_perception) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/02_filtering_and_edges.dir/src/02_filtering_and_edges.cpp.o\x1b[0m\n'}
+[0.799330] (course_opencv_perception) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/12_depth_pose_estimation.dir/src/12_depth_pose_estimation.cpp.o\x1b[0m\n'}
+[0.799432] (course_opencv_perception) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/03_contours_and_blobs.dir/src/03_contours_and_blobs.cpp.o\x1b[0m\n'}
+[0.800374] (-) TimerEvent: {}
+[0.802141] (course_opencv_perception) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/06_stereo_vision.dir/src/06_stereo_vision.cpp.o\x1b[0m\n'}
+[0.806689] (course_opencv_perception) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/01_image_io_colorspaces.dir/src/01_image_io_colorspaces.cpp.o\x1b[0m\n'}
+[0.807269] (course_opencv_perception) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/11_yolo_onnx_dnn.dir/src/11_yolo_onnx_dnn.cpp.o\x1b[0m\n'}
+[0.812326] (course_opencv_perception) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/07_rgbd_pointcloud_node.dir/src/07_rgbd_pointcloud_node.cpp.o\x1b[0m\n'}
+[0.812772] (course_opencv_perception) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/05_camera_calibration.dir/src/05_camera_calibration.cpp.o\x1b[0m\n'}
+[0.815169] (course_opencv_perception) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/08_color_shape_detection.dir/src/08_color_shape_detection.cpp.o\x1b[0m\n'}
+[0.821809] (course_opencv_perception) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/13_multi_camera_fusion_node.dir/src/13_multi_camera_fusion_node.cpp.o\x1b[0m\n'}
+[0.822243] (course_opencv_perception) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/04b_synthetic_camera_pub.dir/src/04b_synthetic_camera_pub.cpp.o\x1b[0m\n'}
+[0.822733] (course_opencv_perception) StdoutLine: {'line': b'[ 53%] Built target 04_cv_bridge_node\n'}
+[0.900576] (-) TimerEvent: {}
+[1.001669] (-) TimerEvent: {}
+[1.105703] (-) TimerEvent: {}
+[1.206261] (-) TimerEvent: {}
+[1.306926] (-) TimerEvent: {}
+[1.409147] (-) TimerEvent: {}
+[1.510358] (-) TimerEvent: {}
+[1.613084] (-) TimerEvent: {}
+[1.713831] (-) TimerEvent: {}
+[1.817887] (-) TimerEvent: {}
+[1.918503] (-) TimerEvent: {}
+[2.019883] (-) TimerEvent: {}
+[2.120697] (-) TimerEvent: {}
+[2.221344] (-) TimerEvent: {}
+[2.324779] (-) TimerEvent: {}
+[2.425448] (-) TimerEvent: {}
+[2.526666] (-) TimerEvent: {}
+[2.627460] (-) TimerEvent: {}
+[2.731182] (-) TimerEvent: {}
+[2.832052] (-) TimerEvent: {}
+[2.933639] (-) TimerEvent: {}
+[3.037632] (-) TimerEvent: {}
+[3.138334] (-) TimerEvent: {}
+[3.239321] (-) TimerEvent: {}
+[3.341669] (-) TimerEvent: {}
+[3.442355] (-) TimerEvent: {}
+[3.544157] (-) TimerEvent: {}
+[3.672632] (-) TimerEvent: {}
+[3.773908] (-) TimerEvent: {}
+[3.874470] (-) TimerEvent: {}
+[3.975120] (-) TimerEvent: {}
+[4.077707] (-) TimerEvent: {}
+[4.178742] (-) TimerEvent: {}
+[4.194789] (course_opencv_perception) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable 01_image_io_colorspaces\x1b[0m\n'}
+[4.207549] (course_opencv_perception) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX executable 06_stereo_vision\x1b[0m\n'}
+[4.230708] (course_opencv_perception) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX executable 11_yolo_onnx_dnn\x1b[0m\n'}
+[4.266498] (course_opencv_perception) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX executable 09_features_orb_sift\x1b[0m\n'}
+[4.271772] (course_opencv_perception) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable 08_color_shape_detection\x1b[0m\n'}
+[4.279578] (-) TimerEvent: {}
+[4.305899] (course_opencv_perception) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable 10_optical_flow\x1b[0m\n'}
+[4.379962] (-) TimerEvent: {}
+[4.481258] (-) TimerEvent: {}
+[4.560563] (course_opencv_perception) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX executable 05_camera_calibration\x1b[0m\n'}
+[4.581563] (-) TimerEvent: {}
+[4.666522] (course_opencv_perception) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX executable 02_filtering_and_edges\x1b[0m\n'}
+[4.666958] (course_opencv_perception) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX executable 12_depth_pose_estimation\x1b[0m\n'}
+[4.681997] (-) TimerEvent: {}
+[4.784675] (-) TimerEvent: {}
+[4.888680] (-) TimerEvent: {}
+[4.989542] (-) TimerEvent: {}
+[5.092904] (-) TimerEvent: {}
+[5.120169] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] \x1b[32m\x1b[1mLinking CXX executable 03_contours_and_blobs\x1b[0m\n'}
+[5.196775] (-) TimerEvent: {}
+[5.298191] (-) TimerEvent: {}
+[5.401942] (-) TimerEvent: {}
+[5.506934] (-) TimerEvent: {}
+[5.610421] (-) TimerEvent: {}
+[5.620357] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 11_yolo_onnx_dnn\n'}
+[5.681398] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 08_color_shape_detection\n'}
+[5.708676] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 10_optical_flow\n'}
+[5.710612] (-) TimerEvent: {}
+[5.720358] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 09_features_orb_sift\n'}
+[5.724670] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 01_image_io_colorspaces\n'}
+[5.769108] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 06_stereo_vision\n'}
+[5.810873] (-) TimerEvent: {}
+[5.911902] (-) TimerEvent: {}
+[5.989812] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 05_camera_calibration\n'}
+[6.012145] (-) TimerEvent: {}
+[6.013524] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 02_filtering_and_edges\n'}
+[6.102528] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 12_depth_pose_estimation\n'}
+[6.112344] (-) TimerEvent: {}
+[6.213118] (-) TimerEvent: {}
+[6.283445] (course_opencv_perception) StdoutLine: {'line': b'[ 89%] Built target 03_contours_and_blobs\n'}
+[6.313384] (-) TimerEvent: {}
+[6.414308] (-) TimerEvent: {}
+[6.514763] (-) TimerEvent: {}
+[6.615275] (-) TimerEvent: {}
+[6.715867] (-) TimerEvent: {}
+[6.816337] (-) TimerEvent: {}
+[6.916713] (-) TimerEvent: {}
+[7.017075] (-) TimerEvent: {}
+[7.117416] (-) TimerEvent: {}
+[7.217842] (-) TimerEvent: {}
+[7.318337] (-) TimerEvent: {}
+[7.418743] (-) TimerEvent: {}
+[7.519088] (-) TimerEvent: {}
+[7.619524] (-) TimerEvent: {}
+[7.719855] (-) TimerEvent: {}
+[7.820177] (-) TimerEvent: {}
+[7.920534] (-) TimerEvent: {}
+[8.020871] (-) TimerEvent: {}
+[8.121193] (-) TimerEvent: {}
+[8.221550] (-) TimerEvent: {}
+[8.321934] (-) TimerEvent: {}
+[8.422313] (-) TimerEvent: {}
+[8.522677] (-) TimerEvent: {}
+[8.623113] (-) TimerEvent: {}
+[8.712113] (course_opencv_perception) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX executable 13_multi_camera_fusion_node\x1b[0m\n'}
+[8.723213] (-) TimerEvent: {}
+[8.823541] (-) TimerEvent: {}
+[8.923922] (-) TimerEvent: {}
+[8.980625] (course_opencv_perception) StdoutLine: {'line': b'[ 92%] Built target 13_multi_camera_fusion_node\n'}
+[9.024056] (-) TimerEvent: {}
+[9.124533] (-) TimerEvent: {}
+[9.224903] (-) TimerEvent: {}
+[9.227148] (course_opencv_perception) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable 04b_synthetic_camera_pub\x1b[0m\n'}
+[9.325194] (-) TimerEvent: {}
+[9.425846] (-) TimerEvent: {}
+[9.453112] (course_opencv_perception) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable 07_rgbd_pointcloud_node\x1b[0m\n'}
+[9.526107] (-) TimerEvent: {}
+[9.609333] (course_opencv_perception) StdoutLine: {'line': b'[100%] Built target 04b_synthetic_camera_pub\n'}
+[9.626338] (-) TimerEvent: {}
+[9.727008] (-) TimerEvent: {}
+[9.827410] (-) TimerEvent: {}
+[9.829746] (course_opencv_perception) StdoutLine: {'line': b'[100%] Built target 07_rgbd_pointcloud_node\n'}
+[9.839463] (course_opencv_perception) CommandEnded: {'returncode': 0}
+[9.840357] (course_opencv_perception) JobProgress: {'identifier': 'course_opencv_perception', 'progress': 'install'}
+[9.849907] (course_opencv_perception) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abhishek/new_course/build/course_opencv_perception'], 'cwd': '/home/abhishek/new_course/build/course_opencv_perception', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/abhishek/Downloads/Antigravity IDE'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'en_IN:en'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'abhishek'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd","stepIndex":316,"toolCall":{"id":"call_14872413997666691483","name":"run_command","argumentsJson":"{\\"BypassSandbox\\":true,\\"CommandLine\\":\\"colcon build --packages-select course_opencv_perception\\",\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Rebuild course_opencv_perception package\\"}"}},"conversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd","stepIndex":316,"rootConversationId":"4e36cdfc-b082-4aa3-81f2-c07b268bb7cd","contentKind":"CONTENT_KIND_CONVERSATION"}'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/home/abhishek/Downloads/Antigravity IDE/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}'), ('GIT_EDITOR', 'false'), ('ANTIGRAVITY_VSCODE_HOST', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/abhishek/.gemini/bin/agy'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/home/abhishek/ros2_ws/src/natnet_ros2_cpp/NatNetSDK/lib'), ('HOME', '/home/abhishek'), ('CHROME_DESKTOP', 'antigravity-ide.desktop'), ('OLDPWD', '/home/abhishek/Downloads'), ('ANTIGRAVITY_AUTH_SUCCESS_APP', 'antigravity-ide'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-ff547b4c-1.10-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '2144'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('SYSTEMD_EXEC_PID', '2660'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('ANTIGRAVITY_AGENT', '1'), ('MICRORTPSGEN', '/home/abhishek/.microxrceddsgen/microxrceddsgen.jar'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '64524'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('ROS_DISTRO', 'humble'), ('ANTIGRAVITY_ROOT_CONVERSATION_ID', '4e36cdfc-b082-4aa3-81f2-c07b268bb7cd'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'abhishek'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:15311'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abhishek'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/abhishek/.gemini/antigravity'), ('WINDOWPATH', '2'), ('ANTIGRAVITY_LS_VERSION', 'cli-2.42.0'), ('PATH', '/home/abhishek/.gemini/antigravity/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/abhishek/.local/bin:/home/abhishek/Ardupilot_new/ardupilot/Tools/autotest:/usr/lib/ccache:/home/abhishek/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/abhishek/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abhishek/.local/bin:/home/abhishek/ardupilot/Tools/autotest'), ('SESSION_MANAGER', 'local/abhishek-Aspire-A715-51G:@/tmp/.ICE-unix/2446,unix/abhishek-Aspire-A715-51G:/tmp/.ICE-unix/2446'), ('INVOCATION_ID', '68a3685949634de9b9c1bf554fff5adf'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('USERPROFILE', '/home/abhishek'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('ANTIGRAVITY_CONVERSATION_ID', '4e36cdfc-b082-4aa3-81f2-c07b268bb7cd'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ANTIGRAVITY_PROJECT_ID', 'c7477676-5a73-4400-b540-dc37a2c78d61'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:38001'), ('TERMINATOR_UUID', 'urn:uuid:63d4a3be-3636-4ca5-9014-009ee23bf54e'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('ANTIGRAVITY_TRAJECTORY_ID', 'f09d89c4-1fb2-4f83-8fa7-247ecd9ab3ec'), ('PWD', '/home/abhishek/new_course/build/course_opencv_perception'), ('PROJ_LIB', '/usr/share/proj'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/abhishek/.config/Antigravity IDE/CachedData/9e3a5da5d6731effd57d47d88bbe5df14ac6ccdd'), ('XDG_DATA_DIRS', '/var/lib/flatpak/exports/share:/home/abhishek/.local/share/flatpak/exports/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/home/abhishek/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('AGY_ENABLE_HUB', '1'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('apm', '/home/abhishek/apm'), ('VTE_VERSION', '6800'), ('ANTIGRAVITY_CSRF_TOKEN', '03165ce3-b7fa-4169-8660-a16fe5519b83'), ('VSCODE_PID', '71789'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[9.859184] (course_opencv_perception) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.859782] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/01_image_io_colorspaces\n'}
+[9.860339] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/02_filtering_and_edges\n'}
+[9.860835] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/03_contours_and_blobs\n'}
+[9.861285] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/05_camera_calibration\n'}
+[9.861714] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/06_stereo_vision\n'}
+[9.862080] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/08_color_shape_detection\n'}
+[9.862488] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/09_features_orb_sift\n'}
+[9.863016] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/10_optical_flow\n'}
+[9.863519] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/11_yolo_onnx_dnn\n'}
+[9.864051] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/12_depth_pose_estimation\n'}
+[9.864515] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04_cv_bridge_node\n'}
+[9.865248] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04b_synthetic_camera_pub\n'}
+[9.866627] (course_opencv_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04b_synthetic_camera_pub" to ""\n'}
+[9.867409] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/07_rgbd_pointcloud_node\n'}
+[9.868848] (course_opencv_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/07_rgbd_pointcloud_node" to ""\n'}
+[9.869295] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/13_multi_camera_fusion_node\n'}
+[9.870919] (course_opencv_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/13_multi_camera_fusion_node" to ""\n'}
+[9.870992] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/package_run_dependencies/course_opencv_perception\n'}
+[9.871073] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/parent_prefix_path/course_opencv_perception\n'}
+[9.871415] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/ament_prefix_path.sh\n'}
+[9.871474] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/ament_prefix_path.dsv\n'}
+[9.871722] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/path.sh\n'}
+[9.871782] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/path.dsv\n'}
+[9.871928] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.bash\n'}
+[9.871979] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.sh\n'}
+[9.872037] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.zsh\n'}
+[9.872092] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.dsv\n'}
+[9.872232] (course_opencv_perception) StdoutLine: {'line': b'-- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.dsv\n'}
+[9.872427] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/packages/course_opencv_perception\n'}
+[9.872494] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/cmake/course_opencv_perceptionConfig.cmake\n'}
+[9.872536] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/cmake/course_opencv_perceptionConfig-version.cmake\n'}
+[9.872592] (course_opencv_perception) StdoutLine: {'line': b'-- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.xml\n'}
+[9.874174] (course_opencv_perception) CommandEnded: {'returncode': 0}
+[9.891273] (course_opencv_perception) JobEnded: {'identifier': 'course_opencv_perception', 'rc': 0}
+[9.891988] (-) EventReactorShutdown: {}

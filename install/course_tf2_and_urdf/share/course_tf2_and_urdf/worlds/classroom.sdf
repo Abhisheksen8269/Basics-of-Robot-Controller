@@ -62,5 +62,19 @@
         </visual>
       </link>
     </model>
+
+    <model name="green_target">
+      <static>true</static>
+      <pose>1.8 -0.85 0.25 0 0 0</pose>
+      <link name="target_link">
+        <collision name="target_collision">
+          <geometry><cylinder><radius>0.20</radius><length>0.50</length></cylinder></geometry>
+        </collision>
+        <visual name="target_visual">
+          <geometry><cylinder><radius>0.20</radius><length>0.50</length></cylinder></geometry>
+          <material><ambient>0.10 0.85 0.20 1</ambient><diffuse>0.10 0.85 0.20 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
   </world>
 </sdf>

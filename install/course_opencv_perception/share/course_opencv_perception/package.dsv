@@ -1,0 +1,8 @@
+source;share/course_opencv_perception/hook/cmake_prefix_path.ps1
+source;share/course_opencv_perception/hook/cmake_prefix_path.dsv
+source;share/course_opencv_perception/hook/cmake_prefix_path.sh
+source;share/course_opencv_perception/local_setup.bash
+source;share/course_opencv_perception/local_setup.dsv
+source;share/course_opencv_perception/local_setup.ps1
+source;share/course_opencv_perception/local_setup.sh
+source;share/course_opencv_perception/local_setup.zsh

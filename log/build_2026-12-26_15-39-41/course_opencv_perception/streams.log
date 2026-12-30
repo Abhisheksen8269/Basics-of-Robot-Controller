@@ -1,0 +1,85 @@
+[0.008s] Invoking command in '/home/abhishek/new_course/build/course_opencv_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_opencv_perception -- -j16 -l16
+[0.034s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.148s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.174s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.176s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.181s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.188s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.200s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.226s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.227s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.310s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.348s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.368s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.380s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.386s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[0.411s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[0.414s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.552s] -- Configuring done
+[0.595s] -- Generating done
+[0.610s] -- Build files have been written to: /home/abhishek/new_course/build/course_opencv_perception
+[0.638s] [35m[1mConsolidate compiler generated dependencies of target 01_image_io_colorspaces[0m
+[0.639s] [35m[1mConsolidate compiler generated dependencies of target 02_filtering_and_edges[0m
+[0.639s] [35m[1mConsolidate compiler generated dependencies of target 08_color_shape_detection[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 06_stereo_vision[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 10_optical_flow[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 05_camera_calibration[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 03_contours_and_blobs[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 09_features_orb_sift[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 12_depth_pose_estimation[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 11_yolo_onnx_dnn[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 07_rgbd_pointcloud_node[0m
+[0.641s] [35m[1mConsolidate compiler generated dependencies of target 04_cv_bridge_node[0m
+[0.643s] [35m[1mConsolidate compiler generated dependencies of target 13_multi_camera_fusion_node[0m
+[0.644s] [35m[1mConsolidate compiler generated dependencies of target 04b_synthetic_camera_pub[0m
+[0.660s] [ 53%] Built target 11_yolo_onnx_dnn
+[0.661s] [ 53%] Built target 10_optical_flow
+[0.661s] [ 28%] [32mBuilding CXX object CMakeFiles/03_contours_and_blobs.dir/src/03_contours_and_blobs.cpp.o[0m
+[0.661s] [ 53%] Built target 05_camera_calibration
+[0.661s] [ 53%] Built target 06_stereo_vision
+[0.661s] [ 53%] Built target 08_color_shape_detection
+[0.661s] [ 53%] Built target 12_depth_pose_estimation
+[0.661s] [ 53%] Built target 02_filtering_and_edges
+[0.662s] [ 64%] Built target 09_features_orb_sift
+[0.662s] [ 67%] Built target 01_image_io_colorspaces
+[0.663s] [ 75%] Built target 07_rgbd_pointcloud_node
+[0.665s] [ 82%] Built target 13_multi_camera_fusion_node
+[0.665s] [ 89%] Built target 04_cv_bridge_node
+[0.666s] [ 96%] Built target 04b_synthetic_camera_pub
+[1.593s] [100%] [32m[1mLinking CXX executable 03_contours_and_blobs[0m
+[1.867s] [100%] Built target 03_contours_and_blobs
+[1.879s] Invoked command in '/home/abhishek/new_course/build/course_opencv_perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_opencv_perception -- -j16 -l16
+[1.886s] Invoking command in '/home/abhishek/new_course/build/course_opencv_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_opencv_perception
+[1.895s] -- Install configuration: ""
+[1.895s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/01_image_io_colorspaces
+[1.895s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/02_filtering_and_edges
+[1.895s] -- Installing: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/03_contours_and_blobs
+[1.895s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/05_camera_calibration
+[1.895s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/06_stereo_vision
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/08_color_shape_detection
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/09_features_orb_sift
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/10_optical_flow
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/11_yolo_onnx_dnn
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/12_depth_pose_estimation
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04_cv_bridge_node
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/04b_synthetic_camera_pub
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/07_rgbd_pointcloud_node
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/lib/course_opencv_perception/13_multi_camera_fusion_node
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/images
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/images/cyber_eye.jpg
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/package_run_dependencies/course_opencv_perception
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/parent_prefix_path/course_opencv_perception
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/ament_prefix_path.sh
+[1.896s] -- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/ament_prefix_path.dsv
+[1.896s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/path.sh
+[1.896s] -- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/environment/path.dsv
+[1.897s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.bash
+[1.897s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.sh
+[1.897s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.zsh
+[1.897s] -- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/local_setup.dsv
+[1.897s] -- Installing: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.dsv
+[1.897s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/ament_index/resource_index/packages/course_opencv_perception
+[1.897s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/cmake/course_opencv_perceptionConfig.cmake
+[1.897s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/cmake/course_opencv_perceptionConfig-version.cmake
+[1.897s] -- Up-to-date: /home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.xml
+[1.898s] Invoked command in '/home/abhishek/new_course/build/course_opencv_perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --install /home/abhishek/new_course/build/course_opencv_perception

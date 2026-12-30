@@ -1,0 +1,228 @@
+[0.179s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'course_tf2_and_urdf', 'course_opencv_perception']
+[0.179s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['course_tf2_and_urdf', 'course_opencv_perception'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7aae616a7190>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7aae617f4cd0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7aae617f4cd0>>, mixin_verb=('build',))
+[0.481s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.481s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.481s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.481s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.481s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.481s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.482s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/abhishek/new_course'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['ignore', 'ignore_ament_install']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'ignore'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'ignore_ament_install'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['colcon_pkg']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'colcon_pkg'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['colcon_meta']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'colcon_meta'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extensions ['ros']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_advanced_nodes) by extension 'ros'
+[0.520s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_advanced_nodes' with type 'ros.ament_cmake' and name 'course_advanced_nodes'
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'ignore'
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'ignore_ament_install'
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['colcon_pkg']
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'colcon_pkg'
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['colcon_meta']
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'colcon_meta'
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extensions ['ros']
+[0.521s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_interfaces) by extension 'ros'
+[0.522s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_interfaces' with type 'ros.ament_cmake' and name 'course_interfaces'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extension 'ignore'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extension 'ignore_ament_install'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extensions ['colcon_pkg']
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extension 'colcon_pkg'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extensions ['colcon_meta']
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extension 'colcon_meta'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extensions ['ros']
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_opencv_perception) by extension 'ros'
+[0.523s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_opencv_perception' with type 'ros.ament_cmake' and name 'course_opencv_perception'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['ignore', 'ignore_ament_install']
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'ignore'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'ignore_ament_install'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['colcon_pkg']
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'colcon_pkg'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['colcon_meta']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'colcon_meta'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extensions ['ros']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_ros2_basics) by extension 'ros'
+[0.524s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_ros2_basics' with type 'ros.ament_cmake' and name 'course_ros2_basics'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'ignore'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'ignore_ament_install'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['colcon_pkg']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'colcon_pkg'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['colcon_meta']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'colcon_meta'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extensions ['ros']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/course_tf2_and_urdf) by extension 'ros'
+[0.526s] DEBUG:colcon.colcon_core.package_identification:Package 'src/course_tf2_and_urdf' with type 'ros.ament_cmake' and name 'course_tf2_and_urdf'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extensions ['ignore', 'ignore_ament_install']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'ignore'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'ignore_ament_install'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extensions ['colcon_pkg']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'colcon_pkg'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extensions ['colcon_meta']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'colcon_meta'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extensions ['ros']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'ros'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extensions ['cmake', 'python']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'cmake'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'python'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extensions ['python_setup_py']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_basics_to_oop) by extension 'python_setup_py'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore_ament_install'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_pkg']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_pkg'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_meta']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_meta'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ros']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ros'
+[0.528s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_controller' with type 'ros.ament_cmake' and name 'my_robot_controller'
+[0.528s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.528s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.529s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.529s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.529s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.553s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'course_advanced_nodes' in 'src/course_advanced_nodes'
+[0.553s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'course_interfaces' in 'src/course_interfaces'
+[0.553s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'my_robot_controller' in 'src/my_robot_controller'
+[0.553s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'course_ros2_basics' in 'src/course_ros2_basics'
+[0.554s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.554s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.556s] WARNING:colcon.colcon_core.prefix_path.colcon:The path '/home/abhishek/ros2_ws/install' in the environment variable COLCON_PREFIX_PATH doesn't exist
+[0.556s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/abhishek/ros2_ws/install/pseudo_rgbd_slam' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.556s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/abhishek/ros2_ws/install/natnet_ros2_cpp' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.556s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/abhishek/ros2_ws/install/cf2_flight' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.556s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/opt/ros/humble' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.556s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/abhishek/ros2_ws/install/natnet_ros2_cpp' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'cmake_target' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'cmake_clean_cache' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'cmake_clean_first' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'cmake_force_configure' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'ament_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'catkin_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_opencv_perception' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.558s] DEBUG:colcon.colcon_core.verb:Building package 'course_opencv_perception' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhishek/new_course/build/course_opencv_perception', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhishek/new_course/install/course_opencv_perception', 'merge_install': False, 'path': '/home/abhishek/new_course/src/course_opencv_perception', 'symlink_install': False, 'test_result_base': None}
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_target' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_clean_cache' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_clean_first' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'cmake_force_configure' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'ament_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'catkin_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'course_tf2_and_urdf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.559s] DEBUG:colcon.colcon_core.verb:Building package 'course_tf2_and_urdf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhishek/new_course/build/course_tf2_and_urdf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhishek/new_course/install/course_tf2_and_urdf', 'merge_install': False, 'path': '/home/abhishek/new_course/src/course_tf2_and_urdf', 'symlink_install': False, 'test_result_base': None}
+[0.559s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.560s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.560s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhishek/new_course/src/course_opencv_perception' with build type 'ament_cmake'
+[0.560s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhishek/new_course/src/course_opencv_perception'
+[0.564s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.564s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.564s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.566s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhishek/new_course/src/course_tf2_and_urdf' with build type 'ament_cmake'
+[0.566s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhishek/new_course/src/course_tf2_and_urdf'
+[0.566s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.566s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.579s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_opencv_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_opencv_perception -- -j16 -l16
+[0.584s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhishek/new_course/build/course_tf2_and_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_tf2_and_urdf -- -j16 -l16
+[0.690s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_opencv_perception' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_opencv_perception -- -j16 -l16
+[0.691s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_opencv_perception)
+[0.695s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_opencv_perception' for CMake module files
+[0.695s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_opencv_perception' for CMake config files
+[0.696s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_opencv_perception', 'cmake_prefix_path')
+[0.696s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/hook/cmake_prefix_path.ps1'
+[0.697s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/hook/cmake_prefix_path.dsv'
+[0.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/hook/cmake_prefix_path.sh'
+[0.698s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_opencv_perception/lib'
+[0.698s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_opencv_perception/bin'
+[0.698s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_opencv_perception/lib/pkgconfig/course_opencv_perception.pc'
+[0.699s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_opencv_perception/lib/python3.10/site-packages'
+[0.700s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_opencv_perception/bin'
+[0.700s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.ps1'
+[0.701s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.dsv'
+[0.701s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.sh'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.bash'
+[0.703s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_opencv_perception/share/course_opencv_perception/package.zsh'
+[0.704s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_opencv_perception/share/colcon-core/packages/course_opencv_perception)
+[0.705s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhishek/new_course/build/course_tf2_and_urdf' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhishek/ros2_ws/install/pseudo_rgbd_slam:/home/abhishek/ros2_ws/install/cf2_flight:/opt/ros/humble /usr/bin/cmake --build /home/abhishek/new_course/build/course_tf2_and_urdf -- -j16 -l16
+[0.706s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(course_tf2_and_urdf)
+[0.706s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf' for CMake module files
+[0.707s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf' for CMake config files
+[0.707s] Level 1:colcon.colcon_core.shell:create_environment_hook('course_tf2_and_urdf', 'cmake_prefix_path')
+[0.707s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.ps1'
+[0.708s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.dsv'
+[0.708s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/hook/cmake_prefix_path.sh'
+[0.709s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib'
+[0.709s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/bin'
+[0.709s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib/pkgconfig/course_tf2_and_urdf.pc'
+[0.710s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/lib/python3.10/site-packages'
+[0.710s] Level 1:colcon.colcon_core.environment:checking '/home/abhishek/new_course/install/course_tf2_and_urdf/bin'
+[0.710s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.ps1'
+[0.712s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.dsv'
+[0.713s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.sh'
+[0.714s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.bash'
+[0.714s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhishek/new_course/install/course_tf2_and_urdf/share/course_tf2_and_urdf/package.zsh'
+[0.715s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhishek/new_course/install/course_tf2_and_urdf/share/colcon-core/packages/course_tf2_and_urdf)
+[0.725s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.725s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.725s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[0.725s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.738s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.738s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.738s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.738s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.NotSupported: Unable to autolaunch a dbus-daemon without a $DISPLAY for X11
+[0.738s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.738s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.ps1'
+[0.740s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhishek/new_course/install/_local_setup_util_ps1.py'
+[0.742s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.ps1'
+[0.743s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.sh'
+[0.744s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhishek/new_course/install/_local_setup_util_sh.py'
+[0.744s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.sh'
+[0.746s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.bash'
+[0.747s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.bash'
+[0.748s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhishek/new_course/install/local_setup.zsh'
+[0.748s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhishek/new_course/install/setup.zsh'

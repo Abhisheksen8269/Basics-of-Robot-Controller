@@ -50,6 +50,23 @@ Visualization Manager:
       Enabled: true
       Topic:
         Value: /goal_marker
+    - Class: rviz_default_plugins/Image
+      Name: FrontCameraRaw
+      Enabled: true
+      Topic:
+        Value: /camera/image_raw
+    - Class: rviz_default_plugins/Image
+      Name: OpenCVProcessed
+      Enabled: true
+      Topic:
+        Value: /camera/image_processed
+    - Class: rviz_default_plugins/PointCloud2
+      Name: CameraDepthCloud
+      Enabled: false
+      Topic:
+        Value: /camera/points
+      Size (m): 0.03
+      Style: Flat Squares
   Enabled: true
   Global Options:
     Fixed Frame: odom
